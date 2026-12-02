@@ -1,0 +1,5312 @@
+{
+    "components": [
+        {
+            "id": 1,
+            "kind": "Capacitor",
+            "mirrored": false,
+            "properties": [
+                {
+                    "id": "reference",
+                    "value": "C1",
+                    "visible": true
+                },
+                {
+                    "id": "value",
+                    "value": "100nF",
+                    "visible": true
+                }
+            ],
+            "propertyBlockJustification": "right",
+            "propertyBlockOffset": {
+                "x": -16,
+                "y": -14
+            },
+            "rotation": 90,
+            "x": -600,
+            "y": -100
+        },
+        {
+            "id": 2,
+            "kind": "Inductor",
+            "mirrored": false,
+            "properties": [
+                {
+                    "id": "reference",
+                    "value": "L1",
+                    "visible": true
+                },
+                {
+                    "id": "value",
+                    "value": "1mH, 150mA",
+                    "visible": true
+                }
+            ],
+            "propertyBlockJustification": "left",
+            "rotation": 0,
+            "x": -550,
+            "y": -200
+        },
+        {
+            "id": 3,
+            "kind": "ElectrolyticCapacitor",
+            "mirrored": false,
+            "properties": [
+                {
+                    "id": "reference",
+                    "value": "C2",
+                    "visible": true
+                },
+                {
+                    "id": "value",
+                    "value": "10uF",
+                    "visible": true
+                }
+            ],
+            "propertyBlockJustification": "right",
+            "propertyBlockOffset": {
+                "x": -14,
+                "y": -14
+            },
+            "rotation": 90,
+            "x": -500,
+            "y": -100
+        },
+        {
+            "id": 4,
+            "kind": "ElectrolyticCapacitor",
+            "mirrored": false,
+            "properties": [
+                {
+                    "id": "reference",
+                    "value": "C3",
+                    "visible": true
+                },
+                {
+                    "id": "value",
+                    "value": "10uF",
+                    "visible": true
+                }
+            ],
+            "propertyBlockJustification": "right",
+            "propertyBlockOffset": {
+                "x": -14,
+                "y": -14
+            },
+            "rotation": 90,
+            "x": -450,
+            "y": -100
+        },
+        {
+            "id": 5,
+            "kind": "Capacitor",
+            "mirrored": false,
+            "properties": [
+                {
+                    "id": "reference",
+                    "value": "C4",
+                    "visible": true
+                },
+                {
+                    "id": "value",
+                    "value": "100nF",
+                    "visible": true
+                }
+            ],
+            "propertyBlockJustification": "left",
+            "propertyBlockOffset": {
+                "x": 14,
+                "y": -14
+            },
+            "rotation": 90,
+            "x": -400,
+            "y": -100
+        },
+        {
+            "id": 7,
+            "kind": "ElectrolyticCapacitor",
+            "mirrored": false,
+            "properties": [
+                {
+                    "id": "reference",
+                    "value": "C5",
+                    "visible": true
+                },
+                {
+                    "id": "value",
+                    "value": "10uF",
+                    "visible": true
+                }
+            ],
+            "propertyBlockJustification": "right",
+            "propertyBlockOffset": {
+                "x": -14,
+                "y": -14
+            },
+            "rotation": 90,
+            "x": -310,
+            "y": -100
+        },
+        {
+            "id": 8,
+            "kind": "SwitchedCapacitorInverter",
+            "mirrored": false,
+            "properties": [
+                {
+                    "id": "reference",
+                    "value": "U2",
+                    "visible": true
+                },
+                {
+                    "id": "value",
+                    "value": "ICL7660S",
+                    "visible": true
+                }
+            ],
+            "propertyBlockJustification": "left",
+            "propertyBlockOffset": {
+                "x": -24,
+                "y": -16
+            },
+            "rotation": 0,
+            "x": 0,
+            "y": -100
+        },
+        {
+            "id": 9,
+            "kind": "ElectrolyticCapacitor",
+            "mirrored": false,
+            "properties": [
+                {
+                    "id": "reference",
+                    "value": "C6",
+                    "visible": true
+                },
+                {
+                    "id": "value",
+                    "value": "10uF",
+                    "visible": true
+                }
+            ],
+            "propertyBlockJustification": "left",
+            "propertyBlockOffset": {
+                "x": 16,
+                "y": -14
+            },
+            "rotation": 270,
+            "x": -170,
+            "y": -50
+        },
+        {
+            "id": 10,
+            "kind": "ElectrolyticCapacitor",
+            "mirrored": false,
+            "properties": [
+                {
+                    "id": "reference",
+                    "value": "C7",
+                    "visible": true
+                },
+                {
+                    "id": "value",
+                    "value": "10uF",
+                    "visible": true
+                }
+            ],
+            "propertyBlockJustification": "right",
+            "propertyBlockOffset": {
+                "x": -14,
+                "y": -14
+            },
+            "rotation": 90,
+            "x": -60,
+            "y": -100
+        },
+        {
+            "id": 11,
+            "kind": "SwitchedCapacitorInverter",
+            "mirrored": false,
+            "properties": [
+                {
+                    "id": "reference",
+                    "value": "U1",
+                    "visible": true
+                },
+                {
+                    "id": "value",
+                    "value": "ICL7660S",
+                    "visible": true
+                }
+            ],
+            "propertyBlockJustification": "left",
+            "propertyBlockOffset": {
+                "x": -24,
+                "y": -16
+            },
+            "rotation": 0,
+            "x": -250,
+            "y": -100
+        },
+        {
+            "id": 12,
+            "kind": "ElectrolyticCapacitor",
+            "mirrored": false,
+            "properties": [
+                {
+                    "id": "reference",
+                    "value": "C8",
+                    "visible": true
+                },
+                {
+                    "id": "value",
+                    "value": "10uF",
+                    "visible": true
+                }
+            ],
+            "propertyBlockJustification": "left",
+            "propertyBlockOffset": {
+                "x": 16,
+                "y": -14
+            },
+            "rotation": 270,
+            "x": 80,
+            "y": -50
+        },
+        {
+            "id": 13,
+            "kind": "Ground",
+            "mirrored": false,
+            "properties": [
+                {
+                    "id": "reference",
+                    "value": "GND1",
+                    "visible": false
+                },
+                {
+                    "id": "value",
+                    "value": "",
+                    "visible": true
+                }
+            ],
+            "propertyBlockJustification": "middle",
+            "rotation": 0,
+            "x": -300,
+            "y": 50
+        },
+        {
+            "id": 14,
+            "kind": "Rail.VCC",
+            "mirrored": false,
+            "properties": [
+                {
+                    "id": "reference",
+                    "value": "PWR1",
+                    "visible": false
+                },
+                {
+                    "id": "value",
+                    "value": "+9V",
+                    "visible": true
+                }
+            ],
+            "propertyBlockJustification": "middle",
+            "propertyBlockOffset": {
+                "x": 0,
+                "y": -18
+            },
+            "rotation": 0,
+            "x": -300,
+            "y": -250
+        },
+        {
+            "id": 15,
+            "kind": "Rail.VCC",
+            "mirrored": true,
+            "properties": [
+                {
+                    "id": "reference",
+                    "value": "PWR2",
+                    "visible": false
+                },
+                {
+                    "id": "value",
+                    "value": "-9V",
+                    "visible": true
+                }
+            ],
+            "propertyBlockJustification": "middle",
+            "rotation": 180,
+            "x": 400,
+            "y": -50
+        },
+        {
+            "id": 16,
+            "kind": "Resistor",
+            "mirrored": false,
+            "properties": [
+                {
+                    "id": "reference",
+                    "value": "R1",
+                    "visible": true
+                },
+                {
+                    "id": "value",
+                    "value": "47R",
+                    "visible": true
+                }
+            ],
+            "propertyBlockJustification": "left",
+            "propertyBlockOffset": {
+                "x": -10,
+                "y": 8
+            },
+            "rotation": 0,
+            "x": 150,
+            "y": -110
+        },
+        {
+            "id": 17,
+            "kind": "ThreeTerminalRegulator",
+            "mirrored": false,
+            "properties": [
+                {
+                    "id": "reference",
+                    "value": "U3",
+                    "visible": true
+                },
+                {
+                    "id": "value",
+                    "value": "79L09",
+                    "visible": true
+                }
+            ],
+            "propertyBlockJustification": "left",
+            "propertyBlockOffset": {
+                "x": -14,
+                "y": -50
+            },
+            "rotation": 0,
+            "x": 250,
+            "y": -110
+        },
+        {
+            "id": 18,
+            "kind": "ElectrolyticCapacitor",
+            "mirrored": false,
+            "properties": [
+                {
+                    "id": "reference",
+                    "value": "C9",
+                    "visible": true
+                },
+                {
+                    "id": "value",
+                    "value": "10uF",
+                    "visible": true
+                }
+            ],
+            "propertyBlockJustification": "left",
+            "propertyBlockOffset": {
+                "x": 16,
+                "y": -14
+            },
+            "rotation": 270,
+            "x": 200,
+            "y": -50
+        },
+        {
+            "id": 19,
+            "kind": "ElectrolyticCapacitor",
+            "mirrored": false,
+            "properties": [
+                {
+                    "id": "reference",
+                    "value": "C10",
+                    "visible": true
+                },
+                {
+                    "id": "value",
+                    "value": "10uF",
+                    "visible": true
+                }
+            ],
+            "propertyBlockJustification": "left",
+            "propertyBlockOffset": {
+                "x": 16,
+                "y": -14
+            },
+            "rotation": 270,
+            "x": 300,
+            "y": -50
+        },
+        {
+            "id": 20,
+            "kind": "BarrelJack55",
+            "mirrored": true,
+            "properties": [
+                {
+                    "id": "reference",
+                    "value": "J1",
+                    "visible": true
+                },
+                {
+                    "id": "value",
+                    "value": "",
+                    "visible": true
+                }
+            ],
+            "propertyBlockJustification": "left",
+            "rotation": 180,
+            "x": -760,
+            "y": -100
+        },
+        {
+            "id": 21,
+            "kind": "SchottkyDiode",
+            "mirrored": false,
+            "properties": [
+                {
+                    "id": "reference",
+                    "value": "D1",
+                    "visible": true
+                },
+                {
+                    "id": "value",
+                    "value": "",
+                    "visible": true
+                }
+            ],
+            "propertyBlockJustification": "left",
+            "rotation": 0,
+            "x": -650,
+            "y": -200
+        }
+    ],
+    "drawingLooseness": 1,
+    "drawingStrokes": 1,
+    "drawingStyle": "hand-drawn",
+    "drawingVariation": "individual",
+    "formatVersion": 13,
+    "grid": {
+        "spacing": 10
+    },
+    "nodes": [
+        {
+            "id": 9,
+            "x": -170,
+            "y": -110
+        },
+        {
+            "id": 11,
+            "x": -300,
+            "y": -130
+        },
+        {
+            "id": 12,
+            "x": -300,
+            "y": -70
+        },
+        {
+            "id": 13,
+            "x": -200,
+            "y": -110
+        },
+        {
+            "id": 15,
+            "x": -500,
+            "y": 0
+        },
+        {
+            "id": 16,
+            "x": -450,
+            "y": 0
+        },
+        {
+            "id": 17,
+            "x": -500,
+            "y": -200
+        },
+        {
+            "id": 18,
+            "x": -450,
+            "y": -200
+        },
+        {
+            "id": 19,
+            "x": -400,
+            "y": -200
+        },
+        {
+            "id": 20,
+            "x": -400,
+            "y": 0
+        },
+        {
+            "id": 21,
+            "x": -250,
+            "y": 0
+        },
+        {
+            "id": 22,
+            "x": -250,
+            "y": -200
+        },
+        {
+            "id": 23,
+            "x": -170,
+            "y": 0
+        },
+        {
+            "id": 24,
+            "x": 0,
+            "y": -200
+        },
+        {
+            "id": 25,
+            "x": -120,
+            "y": 0
+        },
+        {
+            "id": 26,
+            "x": 80,
+            "y": -110
+        },
+        {
+            "id": 27,
+            "x": 200,
+            "y": -110
+        },
+        {
+            "id": 28,
+            "x": 80,
+            "y": 0
+        },
+        {
+            "id": 29,
+            "x": 200,
+            "y": 0
+        },
+        {
+            "id": 30,
+            "x": 250,
+            "y": 0
+        },
+        {
+            "id": 31,
+            "x": 300,
+            "y": -110
+        },
+        {
+            "id": 32,
+            "x": -300,
+            "y": 0
+        },
+        {
+            "id": 33,
+            "x": -300,
+            "y": -200
+        },
+        {
+            "id": 34,
+            "x": -600,
+            "y": -200
+        },
+        {
+            "id": 35,
+            "x": -600,
+            "y": 0
+        }
+    ],
+    "notes": [
+    ],
+    "symbols": [
+        {
+            "category": "Connectors",
+            "id": "BarrelJack55",
+            "name": "5.5 mm DC Barrel Jack",
+            "primitives": [
+                {
+                    "fillRule": "nonzero",
+                    "kind": "Path",
+                    "segments": [
+                        [
+                            "M",
+                            0,
+                            -14
+                        ],
+                        [
+                            "L",
+                            -13,
+                            -14
+                        ],
+                        [
+                            "C",
+                            -19,
+                            -14,
+                            -19,
+                            -6,
+                            -13,
+                            -6
+                        ],
+                        [
+                            "L",
+                            0,
+                            -6
+                        ]
+                    ]
+                },
+                {
+                    "filled": true,
+                    "kind": "Polygon",
+                    "points": [
+                        [
+                            0,
+                            -16
+                        ],
+                        [
+                            4,
+                            -16
+                        ],
+                        [
+                            4,
+                            -4
+                        ],
+                        [
+                            0,
+                            -4
+                        ]
+                    ]
+                },
+                {
+                    "kind": "Line",
+                    "points": [
+                        [
+                            4,
+                            -10
+                        ],
+                        [
+                            30,
+                            -10
+                        ]
+                    ]
+                },
+                {
+                    "kind": "Polyline",
+                    "points": [
+                        [
+                            -18,
+                            10
+                        ],
+                        [
+                            -13,
+                            5
+                        ],
+                        [
+                            -8,
+                            10
+                        ],
+                        [
+                            30,
+                            10
+                        ]
+                    ]
+                }
+            ],
+            "referencePrefix": "J",
+            "showsReference": true,
+            "terminals": [
+                {
+                    "name": "centre",
+                    "x": 30,
+                    "y": -10
+                },
+                {
+                    "name": "sleeve",
+                    "x": 30,
+                    "y": 10
+                }
+            ]
+        },
+        {
+            "category": "Passives",
+            "id": "Capacitor",
+            "name": "Capacitor",
+            "primitives": [
+                {
+                    "kind": "Line",
+                    "points": [
+                        [
+                            -20,
+                            0
+                        ],
+                        [
+                            -5,
+                            0
+                        ]
+                    ]
+                },
+                {
+                    "kind": "Line",
+                    "points": [
+                        [
+                            5,
+                            0
+                        ],
+                        [
+                            20,
+                            0
+                        ]
+                    ]
+                },
+                {
+                    "fillColor": "black",
+                    "filled": true,
+                    "kind": "Polygon",
+                    "points": [
+                        [
+                            -5,
+                            -10
+                        ],
+                        [
+                            -2,
+                            -10
+                        ],
+                        [
+                            -2,
+                            10
+                        ],
+                        [
+                            -5,
+                            10
+                        ]
+                    ]
+                },
+                {
+                    "fillColor": "black",
+                    "filled": true,
+                    "kind": "Polygon",
+                    "points": [
+                        [
+                            2,
+                            -10
+                        ],
+                        [
+                            5,
+                            -10
+                        ],
+                        [
+                            5,
+                            10
+                        ],
+                        [
+                            2,
+                            10
+                        ]
+                    ]
+                }
+            ],
+            "referencePrefix": "C",
+            "showsReference": true,
+            "terminals": [
+                {
+                    "name": "1",
+                    "x": -20,
+                    "y": 0
+                },
+                {
+                    "name": "2",
+                    "x": 20,
+                    "y": 0
+                }
+            ]
+        },
+        {
+            "category": "Passives",
+            "id": "ElectrolyticCapacitor",
+            "name": "Electrolytic Capacitor",
+            "primitives": [
+                {
+                    "kind": "Line",
+                    "points": [
+                        [
+                            -20,
+                            0
+                        ],
+                        [
+                            -5,
+                            0
+                        ]
+                    ]
+                },
+                {
+                    "kind": "Line",
+                    "points": [
+                        [
+                            5,
+                            0
+                        ],
+                        [
+                            20,
+                            0
+                        ]
+                    ]
+                },
+                {
+                    "filled": true,
+                    "kind": "Polygon",
+                    "points": [
+                        [
+                            -5,
+                            -10
+                        ],
+                        [
+                            -2,
+                            -10
+                        ],
+                        [
+                            -2,
+                            10
+                        ],
+                        [
+                            -5,
+                            10
+                        ]
+                    ]
+                },
+                {
+                    "fillColor": "black",
+                    "filled": true,
+                    "kind": "Polygon",
+                    "points": [
+                        [
+                            2,
+                            -10
+                        ],
+                        [
+                            5,
+                            -10
+                        ],
+                        [
+                            5,
+                            10
+                        ],
+                        [
+                            2,
+                            10
+                        ]
+                    ]
+                },
+                {
+                    "kind": "Line",
+                    "points": [
+                        [
+                            -13,
+                            -14
+                        ],
+                        [
+                            -9,
+                            -14
+                        ]
+                    ]
+                },
+                {
+                    "kind": "Line",
+                    "points": [
+                        [
+                            -11,
+                            -16
+                        ],
+                        [
+                            -11,
+                            -12
+                        ]
+                    ]
+                }
+            ],
+            "referencePrefix": "C",
+            "showsReference": true,
+            "terminals": [
+                {
+                    "name": "+",
+                    "x": -20,
+                    "y": 0
+                },
+                {
+                    "name": "-",
+                    "x": 20,
+                    "y": 0
+                }
+            ]
+        },
+        {
+            "category": "Signals/Grounds",
+            "defaultPropertyJustification": "middle",
+            "id": "Ground",
+            "name": "Earth",
+            "primitives": [
+                {
+                    "kind": "Line",
+                    "points": [
+                        [
+                            0,
+                            -20
+                        ],
+                        [
+                            0,
+                            0
+                        ]
+                    ]
+                },
+                {
+                    "kind": "Line",
+                    "points": [
+                        [
+                            -10,
+                            0
+                        ],
+                        [
+                            10,
+                            0
+                        ]
+                    ]
+                },
+                {
+                    "kind": "Line",
+                    "points": [
+                        [
+                            -6,
+                            4
+                        ],
+                        [
+                            6,
+                            4
+                        ]
+                    ]
+                },
+                {
+                    "kind": "Line",
+                    "points": [
+                        [
+                            -2,
+                            8
+                        ],
+                        [
+                            2,
+                            8
+                        ]
+                    ]
+                }
+            ],
+            "referencePrefix": "GND",
+            "showsReference": false,
+            "terminals": [
+                {
+                    "name": "1",
+                    "x": 0,
+                    "y": -20
+                }
+            ]
+        },
+        {
+            "category": "Passives",
+            "id": "Inductor",
+            "name": "Inductor",
+            "primitives": [
+                {
+                    "kind": "Line",
+                    "points": [
+                        [
+                            -20,
+                            0
+                        ],
+                        [
+                            -16,
+                            0
+                        ]
+                    ]
+                },
+                {
+                    "fillRule": "nonzero",
+                    "kind": "Path",
+                    "segments": [
+                        [
+                            "M",
+                            -16,
+                            0
+                        ],
+                        [
+                            "C",
+                            -16,
+                            -7,
+                            -8,
+                            -7,
+                            -8,
+                            0
+                        ],
+                        [
+                            "C",
+                            -8,
+                            -7,
+                            0,
+                            -7,
+                            0,
+                            0
+                        ],
+                        [
+                            "C",
+                            0,
+                            -7,
+                            8,
+                            -7,
+                            8,
+                            0
+                        ],
+                        [
+                            "C",
+                            8,
+                            -7,
+                            16,
+                            -7,
+                            16,
+                            0
+                        ]
+                    ]
+                },
+                {
+                    "kind": "Line",
+                    "points": [
+                        [
+                            16,
+                            0
+                        ],
+                        [
+                            20,
+                            0
+                        ]
+                    ]
+                }
+            ],
+            "referencePrefix": "L",
+            "showsReference": true,
+            "terminals": [
+                {
+                    "name": "1",
+                    "x": -20,
+                    "y": 0
+                },
+                {
+                    "name": "2",
+                    "x": 20,
+                    "y": 0
+                }
+            ]
+        },
+        {
+            "category": "Signals/Power Rails",
+            "defaultPropertyJustification": "middle",
+            "defaultValue": "Vcc",
+            "id": "Rail.VCC",
+            "name": "Power Rail",
+            "primitives": [
+                {
+                    "kind": "Line",
+                    "points": [
+                        [
+                            0,
+                            20
+                        ],
+                        [
+                            0,
+                            0
+                        ]
+                    ]
+                },
+                {
+                    "kind": "Line",
+                    "points": [
+                        [
+                            -10,
+                            0
+                        ],
+                        [
+                            10,
+                            0
+                        ]
+                    ]
+                },
+                {
+                    "fillColor": "black",
+                    "filled": true,
+                    "kind": "Circle",
+                    "points": [
+                        [
+                            0,
+                            0
+                        ]
+                    ],
+                    "radius": 2
+                }
+            ],
+            "referencePrefix": "PWR",
+            "showsReference": false,
+            "terminals": [
+                {
+                    "name": "connection",
+                    "x": 0,
+                    "y": 20
+                }
+            ]
+        },
+        {
+            "category": "Passives",
+            "id": "Resistor",
+            "name": "Resistor",
+            "primitives": [
+                {
+                    "filled": true,
+                    "kind": "Polygon",
+                    "points": [
+                        [
+                            -10,
+                            -5
+                        ],
+                        [
+                            10,
+                            -5
+                        ],
+                        [
+                            10,
+                            5
+                        ],
+                        [
+                            -10,
+                            5
+                        ]
+                    ]
+                },
+                {
+                    "kind": "Line",
+                    "points": [
+                        [
+                            -20,
+                            0
+                        ],
+                        [
+                            -10,
+                            0
+                        ]
+                    ]
+                },
+                {
+                    "kind": "Line",
+                    "points": [
+                        [
+                            10,
+                            0
+                        ],
+                        [
+                            20,
+                            0
+                        ]
+                    ]
+                }
+            ],
+            "referencePrefix": "R",
+            "showsReference": true,
+            "terminals": [
+                {
+                    "name": "1",
+                    "x": -20,
+                    "y": 0
+                },
+                {
+                    "name": "2",
+                    "x": 20,
+                    "y": 0
+                }
+            ]
+        },
+        {
+            "category": "Semiconductors/Diodes",
+            "id": "SchottkyDiode",
+            "name": "Schottky Diode",
+            "primitives": [
+                {
+                    "kind": "Line",
+                    "points": [
+                        [
+                            -20,
+                            0
+                        ],
+                        [
+                            -5,
+                            0
+                        ]
+                    ]
+                },
+                {
+                    "kind": "Line",
+                    "points": [
+                        [
+                            5,
+                            0
+                        ],
+                        [
+                            20,
+                            0
+                        ]
+                    ]
+                },
+                {
+                    "kind": "Polygon",
+                    "points": [
+                        [
+                            -5,
+                            -5
+                        ],
+                        [
+                            -5,
+                            5
+                        ],
+                        [
+                            5,
+                            0
+                        ]
+                    ]
+                },
+                {
+                    "kind": "Polyline",
+                    "points": [
+                        [
+                            2,
+                            -3
+                        ],
+                        [
+                            2,
+                            -5
+                        ],
+                        [
+                            5,
+                            -5
+                        ],
+                        [
+                            5,
+                            5
+                        ],
+                        [
+                            8,
+                            5
+                        ],
+                        [
+                            8,
+                            3
+                        ]
+                    ]
+                }
+            ],
+            "referencePrefix": "D",
+            "showsReference": true,
+            "terminals": [
+                {
+                    "name": "anode",
+                    "x": -20,
+                    "y": 0
+                },
+                {
+                    "name": "cathode",
+                    "x": 20,
+                    "y": 0
+                }
+            ]
+        },
+        {
+            "category": "Semiconductors/ICs/Power Management",
+            "defaultValue": "ICL7660S",
+            "id": "SwitchedCapacitorInverter",
+            "layoutControls": [
+                {
+                    "choices": [
+                        {
+                            "key": "shown",
+                            "label": "Shown",
+                            "symbol": "SwitchedCapacitorInverter",
+                            "terminals": [
+                                {
+                                    "from": "BOOST",
+                                    "to": "BOOST"
+                                },
+                                {
+                                    "from": "CAP+",
+                                    "to": "CAP+"
+                                },
+                                {
+                                    "from": "GND",
+                                    "to": "GND"
+                                },
+                                {
+                                    "from": "CAP-",
+                                    "to": "CAP-"
+                                },
+                                {
+                                    "from": "VOUT",
+                                    "to": "VOUT"
+                                },
+                                {
+                                    "from": "LV",
+                                    "to": "LV"
+                                },
+                                {
+                                    "from": "OSC",
+                                    "to": "OSC"
+                                },
+                                {
+                                    "from": "V+",
+                                    "to": "V+"
+                                }
+                            ]
+                        },
+                        {
+                            "key": "hidden",
+                            "label": "Hidden",
+                            "symbol": "SwitchedCapacitorInverter.NoPinNumbers",
+                            "terminals": [
+                                {
+                                    "from": "BOOST",
+                                    "to": "BOOST"
+                                },
+                                {
+                                    "from": "CAP+",
+                                    "to": "CAP+"
+                                },
+                                {
+                                    "from": "GND",
+                                    "to": "GND"
+                                },
+                                {
+                                    "from": "CAP-",
+                                    "to": "CAP-"
+                                },
+                                {
+                                    "from": "VOUT",
+                                    "to": "VOUT"
+                                },
+                                {
+                                    "from": "LV",
+                                    "to": "LV"
+                                },
+                                {
+                                    "from": "OSC",
+                                    "to": "OSC"
+                                },
+                                {
+                                    "from": "V+",
+                                    "to": "V+"
+                                }
+                            ]
+                        }
+                    ],
+                    "current": "shown",
+                    "key": "pin_numbers",
+                    "label": "Pin numbers"
+                }
+            ],
+            "name": "Switched-Capacitor Inverter (ICL7660S / MAX1044)",
+            "primitives": [
+                {
+                    "filled": true,
+                    "kind": "Polygon",
+                    "points": [
+                        [
+                            -40,
+                            -40
+                        ],
+                        [
+                            40,
+                            -40
+                        ],
+                        [
+                            40,
+                            40
+                        ],
+                        [
+                            -40,
+                            40
+                        ]
+                    ]
+                },
+                {
+                    "kind": "Line",
+                    "points": [
+                        [
+                            50,
+                            -30
+                        ],
+                        [
+                            40,
+                            -30
+                        ]
+                    ]
+                },
+                {
+                    "kind": "Line",
+                    "points": [
+                        [
+                            -50,
+                            -30
+                        ],
+                        [
+                            -40,
+                            -30
+                        ]
+                    ]
+                },
+                {
+                    "kind": "Line",
+                    "points": [
+                        [
+                            0,
+                            50
+                        ],
+                        [
+                            0,
+                            40
+                        ]
+                    ]
+                },
+                {
+                    "kind": "Line",
+                    "points": [
+                        [
+                            -50,
+                            30
+                        ],
+                        [
+                            -40,
+                            30
+                        ]
+                    ]
+                },
+                {
+                    "kind": "Line",
+                    "points": [
+                        [
+                            50,
+                            -10
+                        ],
+                        [
+                            40,
+                            -10
+                        ]
+                    ]
+                },
+                {
+                    "kind": "Line",
+                    "points": [
+                        [
+                            50,
+                            10
+                        ],
+                        [
+                            40,
+                            10
+                        ]
+                    ]
+                },
+                {
+                    "kind": "Line",
+                    "points": [
+                        [
+                            50,
+                            30
+                        ],
+                        [
+                            40,
+                            30
+                        ]
+                    ]
+                },
+                {
+                    "kind": "Line",
+                    "points": [
+                        [
+                            0,
+                            -50
+                        ],
+                        [
+                            0,
+                            -40
+                        ]
+                    ]
+                },
+                {
+                    "kind": "Polyline",
+                    "points": [
+                        [
+                            16,
+                            -27.5
+                        ],
+                        [
+                            16,
+                            -32.5
+                        ],
+                        [
+                            18,
+                            -32.5
+                        ],
+                        [
+                            19,
+                            -31.5
+                        ],
+                        [
+                            18,
+                            -30
+                        ],
+                        [
+                            16,
+                            -30
+                        ]
+                    ]
+                },
+                {
+                    "kind": "Polyline",
+                    "points": [
+                        [
+                            18,
+                            -30
+                        ],
+                        [
+                            19,
+                            -29
+                        ],
+                        [
+                            19,
+                            -28.5
+                        ],
+                        [
+                            18,
+                            -27.5
+                        ],
+                        [
+                            16,
+                            -27.5
+                        ]
+                    ]
+                },
+                {
+                    "kind": "Polyline",
+                    "points": [
+                        [
+                            21.5,
+                            -32.5
+                        ],
+                        [
+                            22.5,
+                            -32.5
+                        ],
+                        [
+                            23.5,
+                            -31.5
+                        ],
+                        [
+                            23.5,
+                            -28.5
+                        ],
+                        [
+                            22.5,
+                            -27.5
+                        ],
+                        [
+                            21.5,
+                            -27.5
+                        ],
+                        [
+                            20.5,
+                            -28.5
+                        ],
+                        [
+                            20.5,
+                            -31.5
+                        ],
+                        [
+                            21.5,
+                            -32.5
+                        ]
+                    ]
+                },
+                {
+                    "kind": "Polyline",
+                    "points": [
+                        [
+                            26,
+                            -32.5
+                        ],
+                        [
+                            27,
+                            -32.5
+                        ],
+                        [
+                            28,
+                            -31.5
+                        ],
+                        [
+                            28,
+                            -28.5
+                        ],
+                        [
+                            27,
+                            -27.5
+                        ],
+                        [
+                            26,
+                            -27.5
+                        ],
+                        [
+                            25,
+                            -28.5
+                        ],
+                        [
+                            25,
+                            -31.5
+                        ],
+                        [
+                            26,
+                            -32.5
+                        ]
+                    ]
+                },
+                {
+                    "kind": "Polyline",
+                    "points": [
+                        [
+                            32.5,
+                            -32.5
+                        ],
+                        [
+                            30.5,
+                            -32.5
+                        ],
+                        [
+                            29.5,
+                            -31.5
+                        ],
+                        [
+                            29.5,
+                            -30.5
+                        ],
+                        [
+                            32.5,
+                            -29.5
+                        ],
+                        [
+                            32.5,
+                            -28.5
+                        ],
+                        [
+                            31.5,
+                            -27.5
+                        ],
+                        [
+                            29.5,
+                            -27.5
+                        ]
+                    ]
+                },
+                {
+                    "kind": "Line",
+                    "points": [
+                        [
+                            34,
+                            -32.5
+                        ],
+                        [
+                            37,
+                            -32.5
+                        ]
+                    ]
+                },
+                {
+                    "kind": "Line",
+                    "points": [
+                        [
+                            35.5,
+                            -32.5
+                        ],
+                        [
+                            35.5,
+                            -27.5
+                        ]
+                    ]
+                },
+                {
+                    "kind": "Polyline",
+                    "points": [
+                        [
+                            43.5,
+                            -36.5
+                        ],
+                        [
+                            45,
+                            -37.5
+                        ],
+                        [
+                            45,
+                            -32.5
+                        ]
+                    ]
+                },
+                {
+                    "kind": "Line",
+                    "points": [
+                        [
+                            43.5,
+                            -32.5
+                        ],
+                        [
+                            46.5,
+                            -32.5
+                        ]
+                    ]
+                },
+                {
+                    "kind": "Polyline",
+                    "points": [
+                        [
+                            -46.5,
+                            -36.5
+                        ],
+                        [
+                            -45.5,
+                            -37.5
+                        ],
+                        [
+                            -44.5,
+                            -37.5
+                        ],
+                        [
+                            -43.5,
+                            -36.5
+                        ],
+                        [
+                            -43.5,
+                            -35.5
+                        ],
+                        [
+                            -46.5,
+                            -32.5
+                        ],
+                        [
+                            -43.5,
+                            -32.5
+                        ]
+                    ]
+                },
+                {
+                    "kind": "Polyline",
+                    "points": [
+                        [
+                            -34,
+                            -32.5
+                        ],
+                        [
+                            -36,
+                            -32.5
+                        ],
+                        [
+                            -37,
+                            -31.5
+                        ],
+                        [
+                            -37,
+                            -28.5
+                        ],
+                        [
+                            -36,
+                            -27.5
+                        ],
+                        [
+                            -34,
+                            -27.5
+                        ]
+                    ]
+                },
+                {
+                    "kind": "Polyline",
+                    "points": [
+                        [
+                            -32.5,
+                            -27.5
+                        ],
+                        [
+                            -32.5,
+                            -31.5
+                        ],
+                        [
+                            -31.5,
+                            -32.5
+                        ],
+                        [
+                            -30.5,
+                            -32.5
+                        ],
+                        [
+                            -29.5,
+                            -31.5
+                        ],
+                        [
+                            -29.5,
+                            -27.5
+                        ]
+                    ]
+                },
+                {
+                    "kind": "Line",
+                    "points": [
+                        [
+                            -32.5,
+                            -29.5
+                        ],
+                        [
+                            -29.5,
+                            -29.5
+                        ]
+                    ]
+                },
+                {
+                    "kind": "Polyline",
+                    "points": [
+                        [
+                            -28,
+                            -27.5
+                        ],
+                        [
+                            -28,
+                            -32.5
+                        ],
+                        [
+                            -26,
+                            -32.5
+                        ],
+                        [
+                            -25,
+                            -31.5
+                        ],
+                        [
+                            -25,
+                            -30.5
+                        ],
+                        [
+                            -26,
+                            -29.5
+                        ],
+                        [
+                            -28,
+                            -29.5
+                        ]
+                    ]
+                },
+                {
+                    "kind": "Line",
+                    "points": [
+                        [
+                            -23.5,
+                            -30
+                        ],
+                        [
+                            -20.5,
+                            -30
+                        ]
+                    ]
+                },
+                {
+                    "kind": "Line",
+                    "points": [
+                        [
+                            -22,
+                            -31.5
+                        ],
+                        [
+                            -22,
+                            -28.5
+                        ]
+                    ]
+                },
+                {
+                    "kind": "Polyline",
+                    "points": [
+                        [
+                            -3,
+                            31.5
+                        ],
+                        [
+                            -5,
+                            31.5
+                        ],
+                        [
+                            -6,
+                            32.5
+                        ],
+                        [
+                            -6,
+                            35.5
+                        ],
+                        [
+                            -5,
+                            36.5
+                        ],
+                        [
+                            -3,
+                            36.5
+                        ],
+                        [
+                            -3,
+                            34
+                        ],
+                        [
+                            -4,
+                            34
+                        ]
+                    ]
+                },
+                {
+                    "kind": "Polyline",
+                    "points": [
+                        [
+                            -1.5,
+                            36.5
+                        ],
+                        [
+                            -1.5,
+                            31.5
+                        ],
+                        [
+                            1.5,
+                            36.5
+                        ],
+                        [
+                            1.5,
+                            31.5
+                        ]
+                    ]
+                },
+                {
+                    "kind": "Polyline",
+                    "points": [
+                        [
+                            3,
+                            36.5
+                        ],
+                        [
+                            3,
+                            31.5
+                        ],
+                        [
+                            5,
+                            31.5
+                        ],
+                        [
+                            6,
+                            32.5
+                        ],
+                        [
+                            6,
+                            35.5
+                        ],
+                        [
+                            5,
+                            36.5
+                        ],
+                        [
+                            3,
+                            36.5
+                        ]
+                    ]
+                },
+                {
+                    "kind": "Polyline",
+                    "points": [
+                        [
+                            4.5,
+                            42.5
+                        ],
+                        [
+                            6.5,
+                            42.5
+                        ],
+                        [
+                            7.5,
+                            43.5
+                        ],
+                        [
+                            6.5,
+                            45
+                        ],
+                        [
+                            5.5,
+                            45
+                        ]
+                    ]
+                },
+                {
+                    "kind": "Polyline",
+                    "points": [
+                        [
+                            6.5,
+                            45
+                        ],
+                        [
+                            7.5,
+                            46
+                        ],
+                        [
+                            7.5,
+                            46.5
+                        ],
+                        [
+                            6.5,
+                            47.5
+                        ],
+                        [
+                            4.5,
+                            47.5
+                        ]
+                    ]
+                },
+                {
+                    "kind": "Polyline",
+                    "points": [
+                        [
+                            -44,
+                            27.5
+                        ],
+                        [
+                            -44,
+                            22.5
+                        ],
+                        [
+                            -46.5,
+                            25.5
+                        ],
+                        [
+                            -43.5,
+                            25.5
+                        ]
+                    ]
+                },
+                {
+                    "kind": "Polyline",
+                    "points": [
+                        [
+                            -34,
+                            27.5
+                        ],
+                        [
+                            -36,
+                            27.5
+                        ],
+                        [
+                            -37,
+                            28.5
+                        ],
+                        [
+                            -37,
+                            31.5
+                        ],
+                        [
+                            -36,
+                            32.5
+                        ],
+                        [
+                            -34,
+                            32.5
+                        ]
+                    ]
+                },
+                {
+                    "kind": "Polyline",
+                    "points": [
+                        [
+                            -32.5,
+                            32.5
+                        ],
+                        [
+                            -32.5,
+                            28.5
+                        ],
+                        [
+                            -31.5,
+                            27.5
+                        ],
+                        [
+                            -30.5,
+                            27.5
+                        ],
+                        [
+                            -29.5,
+                            28.5
+                        ],
+                        [
+                            -29.5,
+                            32.5
+                        ]
+                    ]
+                },
+                {
+                    "kind": "Line",
+                    "points": [
+                        [
+                            -32.5,
+                            30.5
+                        ],
+                        [
+                            -29.5,
+                            30.5
+                        ]
+                    ]
+                },
+                {
+                    "kind": "Polyline",
+                    "points": [
+                        [
+                            -28,
+                            32.5
+                        ],
+                        [
+                            -28,
+                            27.5
+                        ],
+                        [
+                            -26,
+                            27.5
+                        ],
+                        [
+                            -25,
+                            28.5
+                        ],
+                        [
+                            -25,
+                            29.5
+                        ],
+                        [
+                            -26,
+                            30.5
+                        ],
+                        [
+                            -28,
+                            30.5
+                        ]
+                    ]
+                },
+                {
+                    "kind": "Line",
+                    "points": [
+                        [
+                            -23.5,
+                            30
+                        ],
+                        [
+                            -20.5,
+                            30
+                        ]
+                    ]
+                },
+                {
+                    "kind": "Polyline",
+                    "points": [
+                        [
+                            20.5,
+                            -12.5
+                        ],
+                        [
+                            22,
+                            -7.5
+                        ],
+                        [
+                            23.5,
+                            -12.5
+                        ]
+                    ]
+                },
+                {
+                    "kind": "Polyline",
+                    "points": [
+                        [
+                            26,
+                            -12.5
+                        ],
+                        [
+                            27,
+                            -12.5
+                        ],
+                        [
+                            28,
+                            -11.5
+                        ],
+                        [
+                            28,
+                            -8.5
+                        ],
+                        [
+                            27,
+                            -7.5
+                        ],
+                        [
+                            26,
+                            -7.5
+                        ],
+                        [
+                            25,
+                            -8.5
+                        ],
+                        [
+                            25,
+                            -11.5
+                        ],
+                        [
+                            26,
+                            -12.5
+                        ]
+                    ]
+                },
+                {
+                    "kind": "Polyline",
+                    "points": [
+                        [
+                            29.5,
+                            -12.5
+                        ],
+                        [
+                            29.5,
+                            -8.5
+                        ],
+                        [
+                            30.5,
+                            -7.5
+                        ],
+                        [
+                            31.5,
+                            -7.5
+                        ],
+                        [
+                            32.5,
+                            -8.5
+                        ],
+                        [
+                            32.5,
+                            -12.5
+                        ]
+                    ]
+                },
+                {
+                    "kind": "Line",
+                    "points": [
+                        [
+                            34,
+                            -12.5
+                        ],
+                        [
+                            37,
+                            -12.5
+                        ]
+                    ]
+                },
+                {
+                    "kind": "Line",
+                    "points": [
+                        [
+                            35.5,
+                            -12.5
+                        ],
+                        [
+                            35.5,
+                            -7.5
+                        ]
+                    ]
+                },
+                {
+                    "kind": "Polyline",
+                    "points": [
+                        [
+                            46.5,
+                            -17.5
+                        ],
+                        [
+                            43.5,
+                            -17.5
+                        ],
+                        [
+                            43.5,
+                            -15
+                        ],
+                        [
+                            45.5,
+                            -15
+                        ],
+                        [
+                            46.5,
+                            -14
+                        ],
+                        [
+                            46.5,
+                            -13.5
+                        ],
+                        [
+                            45.5,
+                            -12.5
+                        ],
+                        [
+                            43.5,
+                            -12.5
+                        ]
+                    ]
+                },
+                {
+                    "kind": "Polyline",
+                    "points": [
+                        [
+                            29.5,
+                            7.5
+                        ],
+                        [
+                            29.5,
+                            12.5
+                        ],
+                        [
+                            32.5,
+                            12.5
+                        ]
+                    ]
+                },
+                {
+                    "kind": "Polyline",
+                    "points": [
+                        [
+                            34,
+                            7.5
+                        ],
+                        [
+                            35.5,
+                            12.5
+                        ],
+                        [
+                            37,
+                            7.5
+                        ]
+                    ]
+                },
+                {
+                    "kind": "Polyline",
+                    "points": [
+                        [
+                            46.5,
+                            2.5
+                        ],
+                        [
+                            44.5,
+                            2.5
+                        ],
+                        [
+                            43.5,
+                            3.5
+                        ],
+                        [
+                            43.5,
+                            6.5
+                        ],
+                        [
+                            44.5,
+                            7.5
+                        ],
+                        [
+                            45.5,
+                            7.5
+                        ],
+                        [
+                            46.5,
+                            6.5
+                        ],
+                        [
+                            46.5,
+                            5.5
+                        ],
+                        [
+                            45.5,
+                            5
+                        ],
+                        [
+                            43.5,
+                            5
+                        ]
+                    ]
+                },
+                {
+                    "kind": "Polyline",
+                    "points": [
+                        [
+                            26,
+                            27.5
+                        ],
+                        [
+                            27,
+                            27.5
+                        ],
+                        [
+                            28,
+                            28.5
+                        ],
+                        [
+                            28,
+                            31.5
+                        ],
+                        [
+                            27,
+                            32.5
+                        ],
+                        [
+                            26,
+                            32.5
+                        ],
+                        [
+                            25,
+                            31.5
+                        ],
+                        [
+                            25,
+                            28.5
+                        ],
+                        [
+                            26,
+                            27.5
+                        ]
+                    ]
+                },
+                {
+                    "kind": "Polyline",
+                    "points": [
+                        [
+                            32.5,
+                            27.5
+                        ],
+                        [
+                            30.5,
+                            27.5
+                        ],
+                        [
+                            29.5,
+                            28.5
+                        ],
+                        [
+                            29.5,
+                            29.5
+                        ],
+                        [
+                            32.5,
+                            30.5
+                        ],
+                        [
+                            32.5,
+                            31.5
+                        ],
+                        [
+                            31.5,
+                            32.5
+                        ],
+                        [
+                            29.5,
+                            32.5
+                        ]
+                    ]
+                },
+                {
+                    "kind": "Polyline",
+                    "points": [
+                        [
+                            37,
+                            27.5
+                        ],
+                        [
+                            35,
+                            27.5
+                        ],
+                        [
+                            34,
+                            28.5
+                        ],
+                        [
+                            34,
+                            31.5
+                        ],
+                        [
+                            35,
+                            32.5
+                        ],
+                        [
+                            37,
+                            32.5
+                        ]
+                    ]
+                },
+                {
+                    "kind": "Polyline",
+                    "points": [
+                        [
+                            43.5,
+                            22.5
+                        ],
+                        [
+                            46.5,
+                            22.5
+                        ],
+                        [
+                            44.5,
+                            27.5
+                        ]
+                    ]
+                },
+                {
+                    "kind": "Polyline",
+                    "points": [
+                        [
+                            -3.75,
+                            -36.5
+                        ],
+                        [
+                            -2.25,
+                            -31.5
+                        ],
+                        [
+                            -0.75,
+                            -36.5
+                        ]
+                    ]
+                },
+                {
+                    "kind": "Line",
+                    "points": [
+                        [
+                            0.75,
+                            -34
+                        ],
+                        [
+                            3.75,
+                            -34
+                        ]
+                    ]
+                },
+                {
+                    "kind": "Line",
+                    "points": [
+                        [
+                            2.25,
+                            -35.5
+                        ],
+                        [
+                            2.25,
+                            -32.5
+                        ]
+                    ]
+                },
+                {
+                    "kind": "Polyline",
+                    "points": [
+                        [
+                            5.5,
+                            -45
+                        ],
+                        [
+                            4.5,
+                            -46
+                        ],
+                        [
+                            4.5,
+                            -46.5
+                        ],
+                        [
+                            5.5,
+                            -47.5
+                        ],
+                        [
+                            6.5,
+                            -47.5
+                        ],
+                        [
+                            7.5,
+                            -46.5
+                        ],
+                        [
+                            7.5,
+                            -46
+                        ],
+                        [
+                            6.5,
+                            -45
+                        ],
+                        [
+                            5.5,
+                            -45
+                        ],
+                        [
+                            4.5,
+                            -44
+                        ],
+                        [
+                            4.5,
+                            -43.5
+                        ],
+                        [
+                            5.5,
+                            -42.5
+                        ],
+                        [
+                            6.5,
+                            -42.5
+                        ],
+                        [
+                            7.5,
+                            -43.5
+                        ],
+                        [
+                            7.5,
+                            -44
+                        ],
+                        [
+                            6.5,
+                            -45
+                        ]
+                    ]
+                }
+            ],
+            "referencePrefix": "U",
+            "showsReference": true,
+            "terminals": [
+                {
+                    "name": "BOOST",
+                    "x": 50,
+                    "y": -30
+                },
+                {
+                    "name": "CAP+",
+                    "x": -50,
+                    "y": -30
+                },
+                {
+                    "name": "GND",
+                    "x": 0,
+                    "y": 50
+                },
+                {
+                    "name": "CAP-",
+                    "x": -50,
+                    "y": 30
+                },
+                {
+                    "name": "VOUT",
+                    "x": 50,
+                    "y": -10
+                },
+                {
+                    "name": "LV",
+                    "x": 50,
+                    "y": 10
+                },
+                {
+                    "name": "OSC",
+                    "x": 50,
+                    "y": 30
+                },
+                {
+                    "name": "V+",
+                    "x": 0,
+                    "y": -50
+                }
+            ]
+        },
+        {
+            "category": "Semiconductors/ICs/Power Management",
+            "defaultValue": "ICL7660S",
+            "id": "SwitchedCapacitorInverter.NoPinNumbers",
+            "layoutControls": [
+                {
+                    "choices": [
+                        {
+                            "key": "shown",
+                            "label": "Shown",
+                            "symbol": "SwitchedCapacitorInverter",
+                            "terminals": [
+                                {
+                                    "from": "BOOST",
+                                    "to": "BOOST"
+                                },
+                                {
+                                    "from": "CAP+",
+                                    "to": "CAP+"
+                                },
+                                {
+                                    "from": "GND",
+                                    "to": "GND"
+                                },
+                                {
+                                    "from": "CAP-",
+                                    "to": "CAP-"
+                                },
+                                {
+                                    "from": "VOUT",
+                                    "to": "VOUT"
+                                },
+                                {
+                                    "from": "LV",
+                                    "to": "LV"
+                                },
+                                {
+                                    "from": "OSC",
+                                    "to": "OSC"
+                                },
+                                {
+                                    "from": "V+",
+                                    "to": "V+"
+                                }
+                            ]
+                        },
+                        {
+                            "key": "hidden",
+                            "label": "Hidden",
+                            "symbol": "SwitchedCapacitorInverter.NoPinNumbers",
+                            "terminals": [
+                                {
+                                    "from": "BOOST",
+                                    "to": "BOOST"
+                                },
+                                {
+                                    "from": "CAP+",
+                                    "to": "CAP+"
+                                },
+                                {
+                                    "from": "GND",
+                                    "to": "GND"
+                                },
+                                {
+                                    "from": "CAP-",
+                                    "to": "CAP-"
+                                },
+                                {
+                                    "from": "VOUT",
+                                    "to": "VOUT"
+                                },
+                                {
+                                    "from": "LV",
+                                    "to": "LV"
+                                },
+                                {
+                                    "from": "OSC",
+                                    "to": "OSC"
+                                },
+                                {
+                                    "from": "V+",
+                                    "to": "V+"
+                                }
+                            ]
+                        }
+                    ],
+                    "current": "hidden",
+                    "key": "pin_numbers",
+                    "label": "Pin numbers"
+                }
+            ],
+            "name": "Switched-Capacitor Inverter (ICL7660S / MAX1044)",
+            "paletteVisible": false,
+            "primitives": [
+                {
+                    "filled": true,
+                    "kind": "Polygon",
+                    "points": [
+                        [
+                            -40,
+                            -40
+                        ],
+                        [
+                            40,
+                            -40
+                        ],
+                        [
+                            40,
+                            40
+                        ],
+                        [
+                            -40,
+                            40
+                        ]
+                    ]
+                },
+                {
+                    "kind": "Line",
+                    "points": [
+                        [
+                            50,
+                            -30
+                        ],
+                        [
+                            40,
+                            -30
+                        ]
+                    ]
+                },
+                {
+                    "kind": "Line",
+                    "points": [
+                        [
+                            -50,
+                            -30
+                        ],
+                        [
+                            -40,
+                            -30
+                        ]
+                    ]
+                },
+                {
+                    "kind": "Line",
+                    "points": [
+                        [
+                            0,
+                            50
+                        ],
+                        [
+                            0,
+                            40
+                        ]
+                    ]
+                },
+                {
+                    "kind": "Line",
+                    "points": [
+                        [
+                            -50,
+                            30
+                        ],
+                        [
+                            -40,
+                            30
+                        ]
+                    ]
+                },
+                {
+                    "kind": "Line",
+                    "points": [
+                        [
+                            50,
+                            -10
+                        ],
+                        [
+                            40,
+                            -10
+                        ]
+                    ]
+                },
+                {
+                    "kind": "Line",
+                    "points": [
+                        [
+                            50,
+                            10
+                        ],
+                        [
+                            40,
+                            10
+                        ]
+                    ]
+                },
+                {
+                    "kind": "Line",
+                    "points": [
+                        [
+                            50,
+                            30
+                        ],
+                        [
+                            40,
+                            30
+                        ]
+                    ]
+                },
+                {
+                    "kind": "Line",
+                    "points": [
+                        [
+                            0,
+                            -50
+                        ],
+                        [
+                            0,
+                            -40
+                        ]
+                    ]
+                },
+                {
+                    "kind": "Polyline",
+                    "points": [
+                        [
+                            16,
+                            -27.5
+                        ],
+                        [
+                            16,
+                            -32.5
+                        ],
+                        [
+                            18,
+                            -32.5
+                        ],
+                        [
+                            19,
+                            -31.5
+                        ],
+                        [
+                            18,
+                            -30
+                        ],
+                        [
+                            16,
+                            -30
+                        ]
+                    ]
+                },
+                {
+                    "kind": "Polyline",
+                    "points": [
+                        [
+                            18,
+                            -30
+                        ],
+                        [
+                            19,
+                            -29
+                        ],
+                        [
+                            19,
+                            -28.5
+                        ],
+                        [
+                            18,
+                            -27.5
+                        ],
+                        [
+                            16,
+                            -27.5
+                        ]
+                    ]
+                },
+                {
+                    "kind": "Polyline",
+                    "points": [
+                        [
+                            21.5,
+                            -32.5
+                        ],
+                        [
+                            22.5,
+                            -32.5
+                        ],
+                        [
+                            23.5,
+                            -31.5
+                        ],
+                        [
+                            23.5,
+                            -28.5
+                        ],
+                        [
+                            22.5,
+                            -27.5
+                        ],
+                        [
+                            21.5,
+                            -27.5
+                        ],
+                        [
+                            20.5,
+                            -28.5
+                        ],
+                        [
+                            20.5,
+                            -31.5
+                        ],
+                        [
+                            21.5,
+                            -32.5
+                        ]
+                    ]
+                },
+                {
+                    "kind": "Polyline",
+                    "points": [
+                        [
+                            26,
+                            -32.5
+                        ],
+                        [
+                            27,
+                            -32.5
+                        ],
+                        [
+                            28,
+                            -31.5
+                        ],
+                        [
+                            28,
+                            -28.5
+                        ],
+                        [
+                            27,
+                            -27.5
+                        ],
+                        [
+                            26,
+                            -27.5
+                        ],
+                        [
+                            25,
+                            -28.5
+                        ],
+                        [
+                            25,
+                            -31.5
+                        ],
+                        [
+                            26,
+                            -32.5
+                        ]
+                    ]
+                },
+                {
+                    "kind": "Polyline",
+                    "points": [
+                        [
+                            32.5,
+                            -32.5
+                        ],
+                        [
+                            30.5,
+                            -32.5
+                        ],
+                        [
+                            29.5,
+                            -31.5
+                        ],
+                        [
+                            29.5,
+                            -30.5
+                        ],
+                        [
+                            32.5,
+                            -29.5
+                        ],
+                        [
+                            32.5,
+                            -28.5
+                        ],
+                        [
+                            31.5,
+                            -27.5
+                        ],
+                        [
+                            29.5,
+                            -27.5
+                        ]
+                    ]
+                },
+                {
+                    "kind": "Line",
+                    "points": [
+                        [
+                            34,
+                            -32.5
+                        ],
+                        [
+                            37,
+                            -32.5
+                        ]
+                    ]
+                },
+                {
+                    "kind": "Line",
+                    "points": [
+                        [
+                            35.5,
+                            -32.5
+                        ],
+                        [
+                            35.5,
+                            -27.5
+                        ]
+                    ]
+                },
+                {
+                    "kind": "Polyline",
+                    "points": [
+                        [
+                            -34,
+                            -32.5
+                        ],
+                        [
+                            -36,
+                            -32.5
+                        ],
+                        [
+                            -37,
+                            -31.5
+                        ],
+                        [
+                            -37,
+                            -28.5
+                        ],
+                        [
+                            -36,
+                            -27.5
+                        ],
+                        [
+                            -34,
+                            -27.5
+                        ]
+                    ]
+                },
+                {
+                    "kind": "Polyline",
+                    "points": [
+                        [
+                            -32.5,
+                            -27.5
+                        ],
+                        [
+                            -32.5,
+                            -31.5
+                        ],
+                        [
+                            -31.5,
+                            -32.5
+                        ],
+                        [
+                            -30.5,
+                            -32.5
+                        ],
+                        [
+                            -29.5,
+                            -31.5
+                        ],
+                        [
+                            -29.5,
+                            -27.5
+                        ]
+                    ]
+                },
+                {
+                    "kind": "Line",
+                    "points": [
+                        [
+                            -32.5,
+                            -29.5
+                        ],
+                        [
+                            -29.5,
+                            -29.5
+                        ]
+                    ]
+                },
+                {
+                    "kind": "Polyline",
+                    "points": [
+                        [
+                            -28,
+                            -27.5
+                        ],
+                        [
+                            -28,
+                            -32.5
+                        ],
+                        [
+                            -26,
+                            -32.5
+                        ],
+                        [
+                            -25,
+                            -31.5
+                        ],
+                        [
+                            -25,
+                            -30.5
+                        ],
+                        [
+                            -26,
+                            -29.5
+                        ],
+                        [
+                            -28,
+                            -29.5
+                        ]
+                    ]
+                },
+                {
+                    "kind": "Line",
+                    "points": [
+                        [
+                            -23.5,
+                            -30
+                        ],
+                        [
+                            -20.5,
+                            -30
+                        ]
+                    ]
+                },
+                {
+                    "kind": "Line",
+                    "points": [
+                        [
+                            -22,
+                            -31.5
+                        ],
+                        [
+                            -22,
+                            -28.5
+                        ]
+                    ]
+                },
+                {
+                    "kind": "Polyline",
+                    "points": [
+                        [
+                            -3,
+                            31.5
+                        ],
+                        [
+                            -5,
+                            31.5
+                        ],
+                        [
+                            -6,
+                            32.5
+                        ],
+                        [
+                            -6,
+                            35.5
+                        ],
+                        [
+                            -5,
+                            36.5
+                        ],
+                        [
+                            -3,
+                            36.5
+                        ],
+                        [
+                            -3,
+                            34
+                        ],
+                        [
+                            -4,
+                            34
+                        ]
+                    ]
+                },
+                {
+                    "kind": "Polyline",
+                    "points": [
+                        [
+                            -1.5,
+                            36.5
+                        ],
+                        [
+                            -1.5,
+                            31.5
+                        ],
+                        [
+                            1.5,
+                            36.5
+                        ],
+                        [
+                            1.5,
+                            31.5
+                        ]
+                    ]
+                },
+                {
+                    "kind": "Polyline",
+                    "points": [
+                        [
+                            3,
+                            36.5
+                        ],
+                        [
+                            3,
+                            31.5
+                        ],
+                        [
+                            5,
+                            31.5
+                        ],
+                        [
+                            6,
+                            32.5
+                        ],
+                        [
+                            6,
+                            35.5
+                        ],
+                        [
+                            5,
+                            36.5
+                        ],
+                        [
+                            3,
+                            36.5
+                        ]
+                    ]
+                },
+                {
+                    "kind": "Polyline",
+                    "points": [
+                        [
+                            -34,
+                            27.5
+                        ],
+                        [
+                            -36,
+                            27.5
+                        ],
+                        [
+                            -37,
+                            28.5
+                        ],
+                        [
+                            -37,
+                            31.5
+                        ],
+                        [
+                            -36,
+                            32.5
+                        ],
+                        [
+                            -34,
+                            32.5
+                        ]
+                    ]
+                },
+                {
+                    "kind": "Polyline",
+                    "points": [
+                        [
+                            -32.5,
+                            32.5
+                        ],
+                        [
+                            -32.5,
+                            28.5
+                        ],
+                        [
+                            -31.5,
+                            27.5
+                        ],
+                        [
+                            -30.5,
+                            27.5
+                        ],
+                        [
+                            -29.5,
+                            28.5
+                        ],
+                        [
+                            -29.5,
+                            32.5
+                        ]
+                    ]
+                },
+                {
+                    "kind": "Line",
+                    "points": [
+                        [
+                            -32.5,
+                            30.5
+                        ],
+                        [
+                            -29.5,
+                            30.5
+                        ]
+                    ]
+                },
+                {
+                    "kind": "Polyline",
+                    "points": [
+                        [
+                            -28,
+                            32.5
+                        ],
+                        [
+                            -28,
+                            27.5
+                        ],
+                        [
+                            -26,
+                            27.5
+                        ],
+                        [
+                            -25,
+                            28.5
+                        ],
+                        [
+                            -25,
+                            29.5
+                        ],
+                        [
+                            -26,
+                            30.5
+                        ],
+                        [
+                            -28,
+                            30.5
+                        ]
+                    ]
+                },
+                {
+                    "kind": "Line",
+                    "points": [
+                        [
+                            -23.5,
+                            30
+                        ],
+                        [
+                            -20.5,
+                            30
+                        ]
+                    ]
+                },
+                {
+                    "kind": "Polyline",
+                    "points": [
+                        [
+                            20.5,
+                            -12.5
+                        ],
+                        [
+                            22,
+                            -7.5
+                        ],
+                        [
+                            23.5,
+                            -12.5
+                        ]
+                    ]
+                },
+                {
+                    "kind": "Polyline",
+                    "points": [
+                        [
+                            26,
+                            -12.5
+                        ],
+                        [
+                            27,
+                            -12.5
+                        ],
+                        [
+                            28,
+                            -11.5
+                        ],
+                        [
+                            28,
+                            -8.5
+                        ],
+                        [
+                            27,
+                            -7.5
+                        ],
+                        [
+                            26,
+                            -7.5
+                        ],
+                        [
+                            25,
+                            -8.5
+                        ],
+                        [
+                            25,
+                            -11.5
+                        ],
+                        [
+                            26,
+                            -12.5
+                        ]
+                    ]
+                },
+                {
+                    "kind": "Polyline",
+                    "points": [
+                        [
+                            29.5,
+                            -12.5
+                        ],
+                        [
+                            29.5,
+                            -8.5
+                        ],
+                        [
+                            30.5,
+                            -7.5
+                        ],
+                        [
+                            31.5,
+                            -7.5
+                        ],
+                        [
+                            32.5,
+                            -8.5
+                        ],
+                        [
+                            32.5,
+                            -12.5
+                        ]
+                    ]
+                },
+                {
+                    "kind": "Line",
+                    "points": [
+                        [
+                            34,
+                            -12.5
+                        ],
+                        [
+                            37,
+                            -12.5
+                        ]
+                    ]
+                },
+                {
+                    "kind": "Line",
+                    "points": [
+                        [
+                            35.5,
+                            -12.5
+                        ],
+                        [
+                            35.5,
+                            -7.5
+                        ]
+                    ]
+                },
+                {
+                    "kind": "Polyline",
+                    "points": [
+                        [
+                            29.5,
+                            7.5
+                        ],
+                        [
+                            29.5,
+                            12.5
+                        ],
+                        [
+                            32.5,
+                            12.5
+                        ]
+                    ]
+                },
+                {
+                    "kind": "Polyline",
+                    "points": [
+                        [
+                            34,
+                            7.5
+                        ],
+                        [
+                            35.5,
+                            12.5
+                        ],
+                        [
+                            37,
+                            7.5
+                        ]
+                    ]
+                },
+                {
+                    "kind": "Polyline",
+                    "points": [
+                        [
+                            26,
+                            27.5
+                        ],
+                        [
+                            27,
+                            27.5
+                        ],
+                        [
+                            28,
+                            28.5
+                        ],
+                        [
+                            28,
+                            31.5
+                        ],
+                        [
+                            27,
+                            32.5
+                        ],
+                        [
+                            26,
+                            32.5
+                        ],
+                        [
+                            25,
+                            31.5
+                        ],
+                        [
+                            25,
+                            28.5
+                        ],
+                        [
+                            26,
+                            27.5
+                        ]
+                    ]
+                },
+                {
+                    "kind": "Polyline",
+                    "points": [
+                        [
+                            32.5,
+                            27.5
+                        ],
+                        [
+                            30.5,
+                            27.5
+                        ],
+                        [
+                            29.5,
+                            28.5
+                        ],
+                        [
+                            29.5,
+                            29.5
+                        ],
+                        [
+                            32.5,
+                            30.5
+                        ],
+                        [
+                            32.5,
+                            31.5
+                        ],
+                        [
+                            31.5,
+                            32.5
+                        ],
+                        [
+                            29.5,
+                            32.5
+                        ]
+                    ]
+                },
+                {
+                    "kind": "Polyline",
+                    "points": [
+                        [
+                            37,
+                            27.5
+                        ],
+                        [
+                            35,
+                            27.5
+                        ],
+                        [
+                            34,
+                            28.5
+                        ],
+                        [
+                            34,
+                            31.5
+                        ],
+                        [
+                            35,
+                            32.5
+                        ],
+                        [
+                            37,
+                            32.5
+                        ]
+                    ]
+                },
+                {
+                    "kind": "Polyline",
+                    "points": [
+                        [
+                            -3.75,
+                            -36.5
+                        ],
+                        [
+                            -2.25,
+                            -31.5
+                        ],
+                        [
+                            -0.75,
+                            -36.5
+                        ]
+                    ]
+                },
+                {
+                    "kind": "Line",
+                    "points": [
+                        [
+                            0.75,
+                            -34
+                        ],
+                        [
+                            3.75,
+                            -34
+                        ]
+                    ]
+                },
+                {
+                    "kind": "Line",
+                    "points": [
+                        [
+                            2.25,
+                            -35.5
+                        ],
+                        [
+                            2.25,
+                            -32.5
+                        ]
+                    ]
+                }
+            ],
+            "referencePrefix": "U",
+            "showsReference": true,
+            "terminals": [
+                {
+                    "name": "BOOST",
+                    "x": 50,
+                    "y": -30
+                },
+                {
+                    "name": "CAP+",
+                    "x": -50,
+                    "y": -30
+                },
+                {
+                    "name": "GND",
+                    "x": 0,
+                    "y": 50
+                },
+                {
+                    "name": "CAP-",
+                    "x": -50,
+                    "y": 30
+                },
+                {
+                    "name": "VOUT",
+                    "x": 50,
+                    "y": -10
+                },
+                {
+                    "name": "LV",
+                    "x": 50,
+                    "y": 10
+                },
+                {
+                    "name": "OSC",
+                    "x": 50,
+                    "y": 30
+                },
+                {
+                    "name": "V+",
+                    "x": 0,
+                    "y": -50
+                }
+            ]
+        },
+        {
+            "category": "Semiconductors/ICs/Power Management",
+            "id": "ThreeTerminalRegulator",
+            "name": "Three-Terminal Regulator",
+            "primitives": [
+                {
+                    "filled": true,
+                    "kind": "Polygon",
+                    "points": [
+                        [
+                            -20,
+                            -20
+                        ],
+                        [
+                            20,
+                            -20
+                        ],
+                        [
+                            20,
+                            20
+                        ],
+                        [
+                            -20,
+                            20
+                        ]
+                    ]
+                },
+                {
+                    "kind": "Line",
+                    "points": [
+                        [
+                            -30,
+                            0
+                        ],
+                        [
+                            -20,
+                            0
+                        ]
+                    ]
+                },
+                {
+                    "kind": "Line",
+                    "points": [
+                        [
+                            30,
+                            0
+                        ],
+                        [
+                            20,
+                            0
+                        ]
+                    ]
+                },
+                {
+                    "kind": "Line",
+                    "points": [
+                        [
+                            0,
+                            30
+                        ],
+                        [
+                            0,
+                            20
+                        ]
+                    ]
+                },
+                {
+                    "kind": "Line",
+                    "points": [
+                        [
+                            -15.5,
+                            -2.5
+                        ],
+                        [
+                            -15.5,
+                            2.5
+                        ]
+                    ]
+                },
+                {
+                    "kind": "Polyline",
+                    "points": [
+                        [
+                            -12.5,
+                            2.5
+                        ],
+                        [
+                            -12.5,
+                            -2.5
+                        ],
+                        [
+                            -9.5,
+                            2.5
+                        ],
+                        [
+                            -9.5,
+                            -2.5
+                        ]
+                    ]
+                },
+                {
+                    "kind": "Polyline",
+                    "points": [
+                        [
+                            6,
+                            -2.5
+                        ],
+                        [
+                            7,
+                            -2.5
+                        ],
+                        [
+                            8,
+                            -1.5
+                        ],
+                        [
+                            8,
+                            1.5
+                        ],
+                        [
+                            7,
+                            2.5
+                        ],
+                        [
+                            6,
+                            2.5
+                        ],
+                        [
+                            5,
+                            1.5
+                        ],
+                        [
+                            5,
+                            -1.5
+                        ],
+                        [
+                            6,
+                            -2.5
+                        ]
+                    ]
+                },
+                {
+                    "kind": "Polyline",
+                    "points": [
+                        [
+                            9.5,
+                            -2.5
+                        ],
+                        [
+                            9.5,
+                            1.5
+                        ],
+                        [
+                            10.5,
+                            2.5
+                        ],
+                        [
+                            11.5,
+                            2.5
+                        ],
+                        [
+                            12.5,
+                            1.5
+                        ],
+                        [
+                            12.5,
+                            -2.5
+                        ]
+                    ]
+                },
+                {
+                    "kind": "Line",
+                    "points": [
+                        [
+                            14,
+                            -2.5
+                        ],
+                        [
+                            17,
+                            -2.5
+                        ]
+                    ]
+                },
+                {
+                    "kind": "Line",
+                    "points": [
+                        [
+                            15.5,
+                            -2.5
+                        ],
+                        [
+                            15.5,
+                            2.5
+                        ]
+                    ]
+                },
+                {
+                    "kind": "Polyline",
+                    "points": [
+                        [
+                            -3,
+                            11.5
+                        ],
+                        [
+                            -5,
+                            11.5
+                        ],
+                        [
+                            -6,
+                            12.5
+                        ],
+                        [
+                            -6,
+                            15.5
+                        ],
+                        [
+                            -5,
+                            16.5
+                        ],
+                        [
+                            -3,
+                            16.5
+                        ],
+                        [
+                            -3,
+                            14
+                        ],
+                        [
+                            -4,
+                            14
+                        ]
+                    ]
+                },
+                {
+                    "kind": "Polyline",
+                    "points": [
+                        [
+                            -1.5,
+                            16.5
+                        ],
+                        [
+                            -1.5,
+                            11.5
+                        ],
+                        [
+                            1.5,
+                            16.5
+                        ],
+                        [
+                            1.5,
+                            11.5
+                        ]
+                    ]
+                },
+                {
+                    "kind": "Polyline",
+                    "points": [
+                        [
+                            3,
+                            16.5
+                        ],
+                        [
+                            3,
+                            11.5
+                        ],
+                        [
+                            5,
+                            11.5
+                        ],
+                        [
+                            6,
+                            12.5
+                        ],
+                        [
+                            6,
+                            15.5
+                        ],
+                        [
+                            5,
+                            16.5
+                        ],
+                        [
+                            3,
+                            16.5
+                        ]
+                    ]
+                }
+            ],
+            "referencePrefix": "U",
+            "showsReference": true,
+            "terminals": [
+                {
+                    "name": "IN",
+                    "x": -30,
+                    "y": 0
+                },
+                {
+                    "name": "OUT",
+                    "x": 30,
+                    "y": 0
+                },
+                {
+                    "name": "GND",
+                    "x": 0,
+                    "y": 30
+                }
+            ]
+        }
+    ],
+    "wires": [
+        {
+            "end": {
+                "node": 11
+            },
+            "id": 1,
+            "points": [
+                [
+                    -310,
+                    -120
+                ],
+                [
+                    -310,
+                    -130
+                ],
+                [
+                    -300,
+                    -130
+                ]
+            ],
+            "start": {
+                "component": 7,
+                "terminal": 0
+            }
+        },
+        {
+            "end": {
+                "node": 12
+            },
+            "id": 2,
+            "points": [
+                [
+                    -310,
+                    -80
+                ],
+                [
+                    -310,
+                    -70
+                ],
+                [
+                    -300,
+                    -70
+                ]
+            ],
+            "start": {
+                "component": 7,
+                "terminal": 1
+            }
+        },
+        {
+            "end": {
+                "node": 34
+            },
+            "id": 103,
+            "points": [
+                [
+                    -600,
+                    -120
+                ],
+                [
+                    -600,
+                    -200
+                ]
+            ],
+            "start": {
+                "component": 1,
+                "terminal": 0
+            }
+        },
+        {
+            "end": {
+                "component": 2,
+                "terminal": 0
+            },
+            "id": 104,
+            "points": [
+                [
+                    -600,
+                    -200
+                ],
+                [
+                    -570,
+                    -200
+                ]
+            ],
+            "start": {
+                "node": 34
+            }
+        },
+        {
+            "end": {
+                "node": 9
+            },
+            "id": 35,
+            "points": [
+                [
+                    -170,
+                    -70
+                ],
+                [
+                    -170,
+                    -110
+                ]
+            ],
+            "start": {
+                "component": 9,
+                "terminal": 1
+            }
+        },
+        {
+            "end": {
+                "node": 13
+            },
+            "id": 36,
+            "points": [
+                [
+                    -170,
+                    -110
+                ],
+                [
+                    -200,
+                    -110
+                ]
+            ],
+            "start": {
+                "node": 9
+            }
+        },
+        {
+            "end": {
+                "component": 8,
+                "terminal": 1
+            },
+            "id": 38,
+            "points": [
+                [
+                    -60,
+                    -120
+                ],
+                [
+                    -60,
+                    -130
+                ],
+                [
+                    -50,
+                    -130
+                ]
+            ],
+            "start": {
+                "component": 10,
+                "terminal": 0
+            }
+        },
+        {
+            "end": {
+                "component": 8,
+                "terminal": 3
+            },
+            "id": 39,
+            "points": [
+                [
+                    -60,
+                    -80
+                ],
+                [
+                    -60,
+                    -70
+                ],
+                [
+                    -50,
+                    -70
+                ]
+            ],
+            "start": {
+                "component": 10,
+                "terminal": 1
+            }
+        },
+        {
+            "end": {
+                "node": 17
+            },
+            "id": 48,
+            "points": [
+                [
+                    -500,
+                    -120
+                ],
+                [
+                    -500,
+                    -200
+                ]
+            ],
+            "start": {
+                "component": 3,
+                "terminal": 0
+            }
+        },
+        {
+            "end": {
+                "component": 2,
+                "terminal": 1
+            },
+            "id": 49,
+            "points": [
+                [
+                    -500,
+                    -200
+                ],
+                [
+                    -530,
+                    -200
+                ]
+            ],
+            "start": {
+                "node": 17
+            }
+        },
+        {
+            "end": {
+                "node": 35
+            },
+            "id": 106,
+            "points": [
+                [
+                    -600,
+                    -80
+                ],
+                [
+                    -600,
+                    0
+                ]
+            ],
+            "start": {
+                "component": 1,
+                "terminal": 1
+            }
+        },
+        {
+            "end": {
+                "node": 15
+            },
+            "id": 107,
+            "points": [
+                [
+                    -600,
+                    0
+                ],
+                [
+                    -500,
+                    0
+                ]
+            ],
+            "start": {
+                "node": 35
+            }
+        },
+        {
+            "end": {
+                "component": 3,
+                "terminal": 1
+            },
+            "id": 43,
+            "points": [
+                [
+                    -500,
+                    0
+                ],
+                [
+                    -500,
+                    -80
+                ]
+            ],
+            "start": {
+                "node": 15
+            }
+        },
+        {
+            "end": {
+                "node": 16
+            },
+            "id": 45,
+            "points": [
+                [
+                    -450,
+                    -80
+                ],
+                [
+                    -450,
+                    0
+                ]
+            ],
+            "start": {
+                "component": 4,
+                "terminal": 1
+            }
+        },
+        {
+            "end": {
+                "node": 15
+            },
+            "id": 46,
+            "points": [
+                [
+                    -450,
+                    0
+                ],
+                [
+                    -500,
+                    0
+                ]
+            ],
+            "start": {
+                "node": 16
+            }
+        },
+        {
+            "end": {
+                "node": 20
+            },
+            "id": 57,
+            "points": [
+                [
+                    -400,
+                    -80
+                ],
+                [
+                    -400,
+                    0
+                ]
+            ],
+            "start": {
+                "component": 5,
+                "terminal": 1
+            }
+        },
+        {
+            "end": {
+                "node": 16
+            },
+            "id": 58,
+            "points": [
+                [
+                    -400,
+                    0
+                ],
+                [
+                    -450,
+                    0
+                ]
+            ],
+            "start": {
+                "node": 20
+            }
+        },
+        {
+            "end": {
+                "node": 18
+            },
+            "id": 51,
+            "points": [
+                [
+                    -450,
+                    -120
+                ],
+                [
+                    -450,
+                    -200
+                ]
+            ],
+            "start": {
+                "component": 4,
+                "terminal": 0
+            }
+        },
+        {
+            "end": {
+                "node": 17
+            },
+            "id": 52,
+            "points": [
+                [
+                    -450,
+                    -200
+                ],
+                [
+                    -500,
+                    -200
+                ]
+            ],
+            "start": {
+                "node": 18
+            }
+        },
+        {
+            "end": {
+                "node": 19
+            },
+            "id": 54,
+            "points": [
+                [
+                    -400,
+                    -120
+                ],
+                [
+                    -400,
+                    -200
+                ]
+            ],
+            "start": {
+                "component": 5,
+                "terminal": 0
+            }
+        },
+        {
+            "end": {
+                "node": 18
+            },
+            "id": 55,
+            "points": [
+                [
+                    -400,
+                    -200
+                ],
+                [
+                    -450,
+                    -200
+                ]
+            ],
+            "start": {
+                "node": 19
+            }
+        },
+        {
+            "end": {
+                "node": 22
+            },
+            "id": 63,
+            "points": [
+                [
+                    -250,
+                    -150
+                ],
+                [
+                    -250,
+                    -200
+                ]
+            ],
+            "start": {
+                "component": 11,
+                "terminal": 7
+            }
+        },
+        {
+            "end": {
+                "node": 33
+            },
+            "id": 100,
+            "points": [
+                [
+                    -250,
+                    -200
+                ],
+                [
+                    -300,
+                    -200
+                ]
+            ],
+            "start": {
+                "node": 22
+            }
+        },
+        {
+            "end": {
+                "node": 19
+            },
+            "id": 101,
+            "points": [
+                [
+                    -300,
+                    -200
+                ],
+                [
+                    -400,
+                    -200
+                ]
+            ],
+            "start": {
+                "node": 33
+            }
+        },
+        {
+            "end": {
+                "node": 21
+            },
+            "id": 60,
+            "points": [
+                [
+                    -250,
+                    -50
+                ],
+                [
+                    -250,
+                    0
+                ]
+            ],
+            "start": {
+                "component": 11,
+                "terminal": 2
+            }
+        },
+        {
+            "end": {
+                "node": 32
+            },
+            "id": 97,
+            "points": [
+                [
+                    -250,
+                    0
+                ],
+                [
+                    -300,
+                    0
+                ]
+            ],
+            "start": {
+                "node": 21
+            }
+        },
+        {
+            "end": {
+                "node": 20
+            },
+            "id": 98,
+            "points": [
+                [
+                    -300,
+                    0
+                ],
+                [
+                    -400,
+                    0
+                ]
+            ],
+            "start": {
+                "node": 32
+            }
+        },
+        {
+            "end": {
+                "node": 23
+            },
+            "id": 67,
+            "points": [
+                [
+                    -170,
+                    -30
+                ],
+                [
+                    -170,
+                    0
+                ]
+            ],
+            "start": {
+                "component": 9,
+                "terminal": 0
+            }
+        },
+        {
+            "end": {
+                "node": 21
+            },
+            "id": 68,
+            "points": [
+                [
+                    -170,
+                    0
+                ],
+                [
+                    -250,
+                    0
+                ]
+            ],
+            "start": {
+                "node": 23
+            }
+        },
+        {
+            "end": {
+                "node": 22
+            },
+            "id": 65,
+            "points": [
+                [
+                    -200,
+                    -130
+                ],
+                [
+                    -190,
+                    -130
+                ],
+                [
+                    -190,
+                    -200
+                ],
+                [
+                    -250,
+                    -200
+                ]
+            ],
+            "start": {
+                "component": 11,
+                "terminal": 0
+            }
+        },
+        {
+            "end": {
+                "component": 8,
+                "terminal": 2
+            },
+            "id": 66,
+            "points": [
+                [
+                    -170,
+                    -110
+                ],
+                [
+                    -100,
+                    -110
+                ],
+                [
+                    -100,
+                    -20
+                ],
+                [
+                    0,
+                    -20
+                ],
+                [
+                    0,
+                    -50
+                ]
+            ],
+            "start": {
+                "node": 9
+            }
+        },
+        {
+            "end": {
+                "node": 25
+            },
+            "id": 74,
+            "points": [
+                [
+                    -170,
+                    0
+                ],
+                [
+                    -120,
+                    0
+                ]
+            ],
+            "start": {
+                "node": 23
+            }
+        },
+        {
+            "end": {
+                "node": 24
+            },
+            "id": 75,
+            "points": [
+                [
+                    -120,
+                    0
+                ],
+                [
+                    -120,
+                    -200
+                ],
+                [
+                    0,
+                    -200
+                ]
+            ],
+            "start": {
+                "node": 25
+            }
+        },
+        {
+            "end": {
+                "component": 8,
+                "terminal": 7
+            },
+            "id": 71,
+            "points": [
+                [
+                    0,
+                    -200
+                ],
+                [
+                    0,
+                    -150
+                ]
+            ],
+            "start": {
+                "node": 24
+            }
+        },
+        {
+            "end": {
+                "node": 24
+            },
+            "id": 72,
+            "points": [
+                [
+                    50,
+                    -130
+                ],
+                [
+                    60,
+                    -130
+                ],
+                [
+                    60,
+                    -200
+                ],
+                [
+                    0,
+                    -200
+                ]
+            ],
+            "start": {
+                "component": 8,
+                "terminal": 0
+            }
+        },
+        {
+            "end": {
+                "node": 26
+            },
+            "id": 77,
+            "points": [
+                [
+                    80,
+                    -70
+                ],
+                [
+                    80,
+                    -110
+                ]
+            ],
+            "start": {
+                "component": 12,
+                "terminal": 1
+            }
+        },
+        {
+            "end": {
+                "component": 8,
+                "terminal": 4
+            },
+            "id": 78,
+            "points": [
+                [
+                    80,
+                    -110
+                ],
+                [
+                    50,
+                    -110
+                ]
+            ],
+            "start": {
+                "node": 26
+            }
+        },
+        {
+            "end": {
+                "node": 28
+            },
+            "id": 84,
+            "points": [
+                [
+                    80,
+                    -30
+                ],
+                [
+                    80,
+                    0
+                ]
+            ],
+            "start": {
+                "component": 12,
+                "terminal": 0
+            }
+        },
+        {
+            "end": {
+                "node": 25
+            },
+            "id": 85,
+            "points": [
+                [
+                    80,
+                    0
+                ],
+                [
+                    -120,
+                    0
+                ]
+            ],
+            "start": {
+                "node": 28
+            }
+        },
+        {
+            "end": {
+                "component": 16,
+                "terminal": 0
+            },
+            "id": 79,
+            "points": [
+                [
+                    80,
+                    -110
+                ],
+                [
+                    130,
+                    -110
+                ]
+            ],
+            "start": {
+                "node": 26
+            }
+        },
+        {
+            "end": {
+                "node": 27
+            },
+            "id": 81,
+            "points": [
+                [
+                    170,
+                    -110
+                ],
+                [
+                    200,
+                    -110
+                ]
+            ],
+            "start": {
+                "component": 16,
+                "terminal": 1
+            }
+        },
+        {
+            "end": {
+                "component": 17,
+                "terminal": 0
+            },
+            "id": 82,
+            "points": [
+                [
+                    200,
+                    -110
+                ],
+                [
+                    220,
+                    -110
+                ]
+            ],
+            "start": {
+                "node": 27
+            }
+        },
+        {
+            "end": {
+                "node": 27
+            },
+            "id": 83,
+            "points": [
+                [
+                    200,
+                    -70
+                ],
+                [
+                    200,
+                    -110
+                ]
+            ],
+            "start": {
+                "component": 18,
+                "terminal": 1
+            }
+        },
+        {
+            "end": {
+                "node": 29
+            },
+            "id": 87,
+            "points": [
+                [
+                    200,
+                    -30
+                ],
+                [
+                    200,
+                    0
+                ]
+            ],
+            "start": {
+                "component": 18,
+                "terminal": 0
+            }
+        },
+        {
+            "end": {
+                "node": 28
+            },
+            "id": 88,
+            "points": [
+                [
+                    200,
+                    0
+                ],
+                [
+                    80,
+                    0
+                ]
+            ],
+            "start": {
+                "node": 29
+            }
+        },
+        {
+            "end": {
+                "node": 30
+            },
+            "id": 90,
+            "points": [
+                [
+                    200,
+                    0
+                ],
+                [
+                    250,
+                    0
+                ]
+            ],
+            "start": {
+                "node": 29
+            }
+        },
+        {
+            "end": {
+                "component": 19,
+                "terminal": 0
+            },
+            "id": 91,
+            "points": [
+                [
+                    250,
+                    0
+                ],
+                [
+                    300,
+                    0
+                ],
+                [
+                    300,
+                    -30
+                ]
+            ],
+            "start": {
+                "node": 30
+            }
+        },
+        {
+            "end": {
+                "node": 30
+            },
+            "id": 92,
+            "points": [
+                [
+                    250,
+                    -80
+                ],
+                [
+                    250,
+                    0
+                ]
+            ],
+            "start": {
+                "component": 17,
+                "terminal": 2
+            }
+        },
+        {
+            "end": {
+                "node": 31
+            },
+            "id": 94,
+            "points": [
+                [
+                    280,
+                    -110
+                ],
+                [
+                    300,
+                    -110
+                ]
+            ],
+            "start": {
+                "component": 17,
+                "terminal": 1
+            }
+        },
+        {
+            "end": {
+                "component": 19,
+                "terminal": 1
+            },
+            "id": 95,
+            "points": [
+                [
+                    300,
+                    -110
+                ],
+                [
+                    300,
+                    -70
+                ]
+            ],
+            "start": {
+                "node": 31
+            }
+        },
+        {
+            "end": {
+                "component": 15,
+                "terminal": 0
+            },
+            "id": 96,
+            "points": [
+                [
+                    300,
+                    -110
+                ],
+                [
+                    400,
+                    -110
+                ],
+                [
+                    400,
+                    -70
+                ]
+            ],
+            "start": {
+                "node": 31
+            }
+        },
+        {
+            "end": {
+                "node": 32
+            },
+            "id": 99,
+            "points": [
+                [
+                    -300,
+                    30
+                ],
+                [
+                    -300,
+                    0
+                ]
+            ],
+            "start": {
+                "component": 13,
+                "terminal": 0
+            }
+        },
+        {
+            "end": {
+                "node": 33
+            },
+            "id": 102,
+            "points": [
+                [
+                    -300,
+                    -230
+                ],
+                [
+                    -300,
+                    -200
+                ]
+            ],
+            "start": {
+                "component": 14,
+                "terminal": 0
+            }
+        },
+        {
+            "end": {
+                "node": 35
+            },
+            "id": 108,
+            "points": [
+                [
+                    -730,
+                    -90
+                ],
+                [
+                    -700,
+                    -90
+                ],
+                [
+                    -700,
+                    0
+                ],
+                [
+                    -600,
+                    0
+                ]
+            ],
+            "start": {
+                "component": 20,
+                "terminal": 0
+            }
+        },
+        {
+            "end": {
+                "component": 21,
+                "terminal": 0
+            },
+            "id": 109,
+            "points": [
+                [
+                    -730,
+                    -110
+                ],
+                [
+                    -700,
+                    -110
+                ],
+                [
+                    -700,
+                    -200
+                ],
+                [
+                    -670,
+                    -200
+                ]
+            ],
+            "start": {
+                "component": 20,
+                "terminal": 1
+            }
+        },
+        {
+            "end": {
+                "node": 34
+            },
+            "id": 110,
+            "points": [
+                [
+                    -630,
+                    -200
+                ],
+                [
+                    -600,
+                    -200
+                ]
+            ],
+            "start": {
+                "component": 21,
+                "terminal": 1
+            }
+        }
+    ]
+}

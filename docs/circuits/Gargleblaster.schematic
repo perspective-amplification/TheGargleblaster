@@ -1,0 +1,3204 @@
+{
+    "components": [
+        {
+            "id": 1,
+            "kind": "Resistor",
+            "mirrored": false,
+            "properties": [
+                {
+                    "id": "reference",
+                    "value": "R1",
+                    "visible": true
+                },
+                {
+                    "id": "value",
+                    "value": "1M",
+                    "visible": true
+                }
+            ],
+            "propertyBlockJustification": "right",
+            "propertyBlockOffset": {
+                "x": -10,
+                "y": -14
+            },
+            "rotation": 90,
+            "x": -300,
+            "y": -250
+        },
+        {
+            "id": 2,
+            "kind": "Resistor",
+            "mirrored": false,
+            "properties": [
+                {
+                    "id": "reference",
+                    "value": "R2",
+                    "visible": true
+                },
+                {
+                    "id": "value",
+                    "value": "47K",
+                    "visible": true
+                }
+            ],
+            "propertyBlockJustification": "right",
+            "propertyBlockOffset": {
+                "x": -10,
+                "y": -12
+            },
+            "rotation": 90,
+            "x": -200,
+            "y": -250
+        },
+        {
+            "id": 3,
+            "kind": "Resistor",
+            "mirrored": false,
+            "properties": [
+                {
+                    "id": "reference",
+                    "value": "R3",
+                    "visible": true
+                },
+                {
+                    "id": "value",
+                    "value": "220K",
+                    "visible": true
+                }
+            ],
+            "propertyBlockJustification": "right",
+            "propertyBlockOffset": {
+                "x": -10,
+                "y": -14
+            },
+            "rotation": 90,
+            "x": -200,
+            "y": 0
+        },
+        {
+            "id": 4,
+            "kind": "PNP.Compact30",
+            "mirrored": false,
+            "properties": [
+                {
+                    "id": "reference",
+                    "value": "Q1",
+                    "visible": true
+                },
+                {
+                    "id": "value",
+                    "value": "hfe 60-70",
+                    "visible": true
+                }
+            ],
+            "propertyBlockJustification": "left",
+            "propertyBlockOffset": {
+                "x": 12,
+                "y": -14
+            },
+            "rotation": 0,
+            "x": -160,
+            "y": -100
+        },
+        {
+            "id": 5,
+            "kind": "Capacitor",
+            "mirrored": false,
+            "properties": [
+                {
+                    "id": "reference",
+                    "value": "C1",
+                    "visible": true
+                },
+                {
+                    "id": "value",
+                    "value": "100nF",
+                    "visible": true
+                }
+            ],
+            "propertyBlockJustification": "left",
+            "rotation": 0,
+            "x": -250,
+            "y": -100
+        },
+        {
+            "id": 6,
+            "kind": "Resistor",
+            "mirrored": false,
+            "properties": [
+                {
+                    "id": "reference",
+                    "value": "R4",
+                    "visible": true
+                },
+                {
+                    "id": "value",
+                    "value": "10K",
+                    "visible": true
+                }
+            ],
+            "propertyBlockJustification": "right",
+            "propertyBlockOffset": {
+                "x": -10,
+                "y": -12
+            },
+            "rotation": 90,
+            "x": -150,
+            "y": -250
+        },
+        {
+            "id": 7,
+            "kind": "PNP.Compact30",
+            "mirrored": false,
+            "properties": [
+                {
+                    "id": "reference",
+                    "value": "Q2",
+                    "visible": true
+                },
+                {
+                    "id": "value",
+                    "value": "hfe 60-70",
+                    "visible": true
+                }
+            ],
+            "propertyBlockJustification": "left",
+            "propertyBlockOffset": {
+                "x": 12,
+                "y": -14
+            },
+            "rotation": 0,
+            "x": -110,
+            "y": -150
+        },
+        {
+            "id": 8,
+            "kind": "Resistor",
+            "mirrored": false,
+            "properties": [
+                {
+                    "id": "reference",
+                    "value": "R5",
+                    "visible": true
+                },
+                {
+                    "id": "value",
+                    "value": "3K3",
+                    "visible": true
+                }
+            ],
+            "propertyBlockJustification": "right",
+            "propertyBlockOffset": {
+                "x": -10,
+                "y": -12
+            },
+            "rotation": 90,
+            "x": -100,
+            "y": -250
+        },
+        {
+            "id": 9,
+            "kind": "ElectrolyticCapacitor",
+            "mirrored": false,
+            "properties": [
+                {
+                    "id": "reference",
+                    "value": "C2",
+                    "visible": true
+                },
+                {
+                    "id": "value",
+                    "value": "10uF",
+                    "visible": true
+                }
+            ],
+            "propertyBlockJustification": "right",
+            "propertyBlockOffset": {
+                "x": -16,
+                "y": -12
+            },
+            "rotation": 90,
+            "x": -50,
+            "y": -250
+        },
+        {
+            "id": 10,
+            "kind": "Resistor",
+            "mirrored": false,
+            "properties": [
+                {
+                    "id": "reference",
+                    "value": "R6",
+                    "visible": true
+                },
+                {
+                    "id": "value",
+                    "value": "10K",
+                    "visible": true
+                }
+            ],
+            "propertyBlockJustification": "right",
+            "propertyBlockOffset": {
+                "x": -10,
+                "y": -12
+            },
+            "rotation": 90,
+            "x": -100,
+            "y": 0
+        },
+        {
+            "id": 11,
+            "kind": "Diode",
+            "mirrored": false,
+            "properties": [
+                {
+                    "id": "reference",
+                    "value": "D1",
+                    "visible": true
+                },
+                {
+                    "id": "value",
+                    "value": "1N34A",
+                    "visible": true
+                }
+            ],
+            "propertyBlockJustification": "right",
+            "propertyBlockOffset": {
+                "x": -8,
+                "y": -12
+            },
+            "rotation": 270,
+            "x": 50,
+            "y": -250
+        },
+        {
+            "id": 12,
+            "kind": "Capacitor",
+            "mirrored": false,
+            "properties": [
+                {
+                    "id": "reference",
+                    "value": "C3",
+                    "visible": true
+                },
+                {
+                    "id": "value",
+                    "value": "220nF",
+                    "visible": true
+                }
+            ],
+            "propertyBlockJustification": "left",
+            "rotation": 0,
+            "x": -50,
+            "y": -100
+        },
+        {
+            "id": 13,
+            "kind": "Potentiometer",
+            "mirrored": true,
+            "properties": [
+                {
+                    "id": "reference",
+                    "value": "VR1",
+                    "visible": true
+                },
+                {
+                    "id": "value",
+                    "value": "B100K",
+                    "visible": true
+                }
+            ],
+            "propertyBlockJustification": "left",
+            "propertyBlockOffset": {
+                "x": -10,
+                "y": 8
+            },
+            "rotation": 0,
+            "x": 0,
+            "y": -100
+        },
+        {
+            "id": 15,
+            "kind": "PNP.Compact30",
+            "mirrored": false,
+            "properties": [
+                {
+                    "id": "reference",
+                    "value": "Q3",
+                    "visible": true
+                },
+                {
+                    "id": "value",
+                    "value": "hfe 90-120",
+                    "visible": true
+                }
+            ],
+            "propertyBlockJustification": "left",
+            "propertyBlockOffset": {
+                "x": 12,
+                "y": -14
+            },
+            "rotation": 0,
+            "x": 140,
+            "y": -200
+        },
+        {
+            "id": 16,
+            "kind": "Resistor",
+            "mirrored": false,
+            "properties": [
+                {
+                    "id": "reference",
+                    "value": "R7",
+                    "visible": true
+                },
+                {
+                    "id": "value",
+                    "value": "10K",
+                    "visible": true
+                }
+            ],
+            "propertyBlockJustification": "right",
+            "propertyBlockOffset": {
+                "x": -10,
+                "y": -12
+            },
+            "rotation": 90,
+            "x": 150,
+            "y": 0
+        },
+        {
+            "id": 17,
+            "kind": "Capacitor",
+            "mirrored": false,
+            "properties": [
+                {
+                    "id": "reference",
+                    "value": "C4",
+                    "visible": true
+                },
+                {
+                    "id": "value",
+                    "value": "47pF",
+                    "visible": true
+                }
+            ],
+            "propertyBlockJustification": "left",
+            "rotation": 0,
+            "x": 100,
+            "y": -150
+        },
+        {
+            "id": 18,
+            "kind": "Resistor",
+            "mirrored": false,
+            "properties": [
+                {
+                    "id": "reference",
+                    "value": "R8",
+                    "visible": true
+                },
+                {
+                    "id": "value",
+                    "value": "18K",
+                    "visible": true
+                }
+            ],
+            "propertyBlockJustification": "right",
+            "propertyBlockOffset": {
+                "x": -10,
+                "y": -12
+            },
+            "rotation": 90,
+            "x": 150,
+            "y": -100
+        },
+        {
+            "id": 19,
+            "kind": "Resistor",
+            "mirrored": false,
+            "properties": [
+                {
+                    "id": "reference",
+                    "value": "R9",
+                    "visible": true
+                },
+                {
+                    "id": "value",
+                    "value": "10K",
+                    "visible": true
+                }
+            ],
+            "propertyBlockJustification": "right",
+            "propertyBlockOffset": {
+                "x": -10,
+                "y": -12
+            },
+            "rotation": 90,
+            "x": 200,
+            "y": -250
+        },
+        {
+            "id": 20,
+            "kind": "Capacitor",
+            "mirrored": false,
+            "properties": [
+                {
+                    "id": "reference",
+                    "value": "C5",
+                    "visible": true
+                },
+                {
+                    "id": "value",
+                    "value": "100nF",
+                    "visible": true
+                }
+            ],
+            "propertyBlockJustification": "left",
+            "rotation": 0,
+            "x": 250,
+            "y": -50
+        },
+        {
+            "id": 21,
+            "kind": "Capacitor",
+            "mirrored": false,
+            "properties": [
+                {
+                    "id": "reference",
+                    "value": "C6",
+                    "visible": true
+                },
+                {
+                    "id": "value",
+                    "value": "2.2nF",
+                    "visible": true
+                }
+            ],
+            "propertyBlockJustification": "left",
+            "rotation": 0,
+            "x": 250,
+            "y": -150
+        },
+        {
+            "id": 22,
+            "kind": "Resistor",
+            "mirrored": false,
+            "properties": [
+                {
+                    "id": "reference",
+                    "value": "R10",
+                    "visible": true
+                },
+                {
+                    "id": "value",
+                    "value": "10K",
+                    "visible": true
+                }
+            ],
+            "propertyBlockJustification": "right",
+            "propertyBlockOffset": {
+                "x": -10,
+                "y": -12
+            },
+            "rotation": 90,
+            "x": 300,
+            "y": -250
+        },
+        {
+            "id": 24,
+            "kind": "NPN.Compact30",
+            "mirrored": false,
+            "properties": [
+                {
+                    "id": "reference",
+                    "value": "Q4",
+                    "visible": true
+                },
+                {
+                    "id": "value",
+                    "value": "2N3904",
+                    "visible": true
+                }
+            ],
+            "propertyBlockJustification": "left",
+            "propertyBlockOffset": {
+                "x": 16,
+                "y": -14
+            },
+            "rotation": 0,
+            "x": 390,
+            "y": -100
+        },
+        {
+            "id": 25,
+            "kind": "Resistor",
+            "mirrored": false,
+            "properties": [
+                {
+                    "id": "reference",
+                    "value": "R11",
+                    "visible": true
+                },
+                {
+                    "id": "value",
+                    "value": "10K",
+                    "visible": true
+                }
+            ],
+            "propertyBlockJustification": "right",
+            "propertyBlockOffset": {
+                "x": -10,
+                "y": -12
+            },
+            "rotation": 90,
+            "x": 400,
+            "y": 0
+        },
+        {
+            "id": 27,
+            "kind": "Potentiometer",
+            "mirrored": true,
+            "properties": [
+                {
+                    "id": "reference",
+                    "value": "VR2",
+                    "visible": true
+                },
+                {
+                    "id": "value",
+                    "value": "A100K",
+                    "visible": true
+                }
+            ],
+            "propertyBlockJustification": "right",
+            "propertyBlockOffset": {
+                "x": -8,
+                "y": -12
+            },
+            "rotation": 90,
+            "x": 300,
+            "y": -100
+        },
+        {
+            "id": 28,
+            "kind": "Ground",
+            "mirrored": false,
+            "properties": [
+                {
+                    "id": "reference",
+                    "value": "GND1",
+                    "visible": false
+                },
+                {
+                    "id": "value",
+                    "value": "",
+                    "visible": true
+                }
+            ],
+            "propertyBlockJustification": "middle",
+            "rotation": 0,
+            "x": 100,
+            "y": -250
+        },
+        {
+            "id": 29,
+            "kind": "Rail.VCC",
+            "mirrored": false,
+            "properties": [
+                {
+                    "id": "reference",
+                    "value": "PWR1",
+                    "visible": false
+                },
+                {
+                    "id": "value",
+                    "value": "+9V",
+                    "visible": true
+                }
+            ],
+            "propertyBlockJustification": "middle",
+            "propertyBlockOffset": {
+                "x": 0,
+                "y": -16
+            },
+            "rotation": 0,
+            "x": 400,
+            "y": -300
+        },
+        {
+            "id": 30,
+            "kind": "Rail.VCC",
+            "mirrored": false,
+            "properties": [
+                {
+                    "id": "reference",
+                    "value": "PWR2",
+                    "visible": false
+                },
+                {
+                    "id": "value",
+                    "value": "-9V",
+                    "visible": true
+                }
+            ],
+            "propertyBlockJustification": "middle",
+            "propertyBlockOffset": {
+                "x": 0,
+                "y": 4
+            },
+            "rotation": 180,
+            "x": 100,
+            "y": 100
+        },
+        {
+            "id": 31,
+            "kind": "Port.Input",
+            "mirrored": false,
+            "properties": [
+                {
+                    "id": "reference",
+                    "value": "PORT1",
+                    "visible": false
+                },
+                {
+                    "id": "value",
+                    "value": "IN",
+                    "visible": true
+                }
+            ],
+            "propertyBlockJustification": "left",
+            "rotation": 0,
+            "x": -390,
+            "y": -100
+        },
+        {
+            "id": 32,
+            "kind": "Port.Output",
+            "mirrored": false,
+            "properties": [
+                {
+                    "id": "reference",
+                    "value": "PORT2",
+                    "visible": false
+                },
+                {
+                    "id": "value",
+                    "value": "OUT",
+                    "visible": true
+                }
+            ],
+            "propertyBlockJustification": "left",
+            "rotation": 0,
+            "x": 490,
+            "y": -50
+        }
+    ],
+    "drawingLooseness": 1,
+    "drawingStrokes": 1,
+    "drawingStyle": "hand-drawn",
+    "drawingVariation": "individual",
+    "formatVersion": 13,
+    "grid": {
+        "spacing": 10
+    },
+    "nodes": [
+        {
+            "id": 1,
+            "x": -200,
+            "y": -150
+        },
+        {
+            "id": 2,
+            "x": -200,
+            "y": -300
+        },
+        {
+            "id": 3,
+            "x": -150,
+            "y": -300
+        },
+        {
+            "id": 4,
+            "x": -150,
+            "y": -200
+        },
+        {
+            "id": 5,
+            "x": -100,
+            "y": -300
+        },
+        {
+            "id": 6,
+            "x": -100,
+            "y": -50
+        },
+        {
+            "id": 7,
+            "x": -200,
+            "y": -100
+        },
+        {
+            "id": 8,
+            "x": -150,
+            "y": -150
+        },
+        {
+            "id": 9,
+            "x": -100,
+            "y": -100
+        },
+        {
+            "id": 10,
+            "x": -50,
+            "y": -300
+        },
+        {
+            "id": 11,
+            "x": -100,
+            "y": -200
+        },
+        {
+            "id": 12,
+            "x": 50,
+            "y": -200
+        },
+        {
+            "id": 13,
+            "x": -100,
+            "y": 50
+        },
+        {
+            "id": 14,
+            "x": 50,
+            "y": -300
+        },
+        {
+            "id": 15,
+            "x": 50,
+            "y": -150
+        },
+        {
+            "id": 16,
+            "x": 150,
+            "y": -150
+        },
+        {
+            "id": 17,
+            "x": 150,
+            "y": -300
+        },
+        {
+            "id": 18,
+            "x": 200,
+            "y": -300
+        },
+        {
+            "id": 19,
+            "x": 300,
+            "y": -150
+        },
+        {
+            "id": 20,
+            "x": 150,
+            "y": -50
+        },
+        {
+            "id": 21,
+            "x": 200,
+            "y": -50
+        },
+        {
+            "id": 22,
+            "x": 150,
+            "y": 50
+        },
+        {
+            "id": 23,
+            "x": 300,
+            "y": -120
+        },
+        {
+            "id": 24,
+            "x": 300,
+            "y": -80
+        },
+        {
+            "id": 25,
+            "x": 100,
+            "y": -300
+        },
+        {
+            "id": 26,
+            "x": 100,
+            "y": 50
+        },
+        {
+            "id": 27,
+            "x": 400,
+            "y": -50
+        },
+        {
+            "id": 28,
+            "x": -300,
+            "y": -100
+        }
+    ],
+    "notes": [
+    ],
+    "symbols": [
+        {
+            "category": "Passives",
+            "id": "Capacitor",
+            "name": "Capacitor",
+            "primitives": [
+                {
+                    "kind": "Line",
+                    "points": [
+                        [
+                            -20,
+                            0
+                        ],
+                        [
+                            -5,
+                            0
+                        ]
+                    ]
+                },
+                {
+                    "kind": "Line",
+                    "points": [
+                        [
+                            5,
+                            0
+                        ],
+                        [
+                            20,
+                            0
+                        ]
+                    ]
+                },
+                {
+                    "fillColor": "black",
+                    "filled": true,
+                    "kind": "Polygon",
+                    "points": [
+                        [
+                            -5,
+                            -10
+                        ],
+                        [
+                            -2,
+                            -10
+                        ],
+                        [
+                            -2,
+                            10
+                        ],
+                        [
+                            -5,
+                            10
+                        ]
+                    ]
+                },
+                {
+                    "fillColor": "black",
+                    "filled": true,
+                    "kind": "Polygon",
+                    "points": [
+                        [
+                            2,
+                            -10
+                        ],
+                        [
+                            5,
+                            -10
+                        ],
+                        [
+                            5,
+                            10
+                        ],
+                        [
+                            2,
+                            10
+                        ]
+                    ]
+                }
+            ],
+            "referencePrefix": "C",
+            "showsReference": true,
+            "terminals": [
+                {
+                    "name": "1",
+                    "x": -20,
+                    "y": 0
+                },
+                {
+                    "name": "2",
+                    "x": 20,
+                    "y": 0
+                }
+            ]
+        },
+        {
+            "category": "Semiconductors/Diodes",
+            "id": "Diode",
+            "name": "Diode",
+            "primitives": [
+                {
+                    "kind": "Line",
+                    "points": [
+                        [
+                            -20,
+                            0
+                        ],
+                        [
+                            -5,
+                            0
+                        ]
+                    ]
+                },
+                {
+                    "kind": "Line",
+                    "points": [
+                        [
+                            5,
+                            0
+                        ],
+                        [
+                            20,
+                            0
+                        ]
+                    ]
+                },
+                {
+                    "kind": "Polygon",
+                    "points": [
+                        [
+                            -5,
+                            -5
+                        ],
+                        [
+                            -5,
+                            5
+                        ],
+                        [
+                            5,
+                            0
+                        ]
+                    ]
+                },
+                {
+                    "kind": "Line",
+                    "points": [
+                        [
+                            5,
+                            -5
+                        ],
+                        [
+                            5,
+                            5
+                        ]
+                    ]
+                }
+            ],
+            "referencePrefix": "D",
+            "showsReference": true,
+            "terminals": [
+                {
+                    "name": "anode",
+                    "x": -20,
+                    "y": 0
+                },
+                {
+                    "name": "cathode",
+                    "x": 20,
+                    "y": 0
+                }
+            ]
+        },
+        {
+            "category": "Passives",
+            "id": "ElectrolyticCapacitor",
+            "name": "Electrolytic Capacitor",
+            "primitives": [
+                {
+                    "kind": "Line",
+                    "points": [
+                        [
+                            -20,
+                            0
+                        ],
+                        [
+                            -5,
+                            0
+                        ]
+                    ]
+                },
+                {
+                    "kind": "Line",
+                    "points": [
+                        [
+                            5,
+                            0
+                        ],
+                        [
+                            20,
+                            0
+                        ]
+                    ]
+                },
+                {
+                    "filled": true,
+                    "kind": "Polygon",
+                    "points": [
+                        [
+                            -5,
+                            -10
+                        ],
+                        [
+                            -2,
+                            -10
+                        ],
+                        [
+                            -2,
+                            10
+                        ],
+                        [
+                            -5,
+                            10
+                        ]
+                    ]
+                },
+                {
+                    "fillColor": "black",
+                    "filled": true,
+                    "kind": "Polygon",
+                    "points": [
+                        [
+                            2,
+                            -10
+                        ],
+                        [
+                            5,
+                            -10
+                        ],
+                        [
+                            5,
+                            10
+                        ],
+                        [
+                            2,
+                            10
+                        ]
+                    ]
+                },
+                {
+                    "kind": "Line",
+                    "points": [
+                        [
+                            -13,
+                            -14
+                        ],
+                        [
+                            -9,
+                            -14
+                        ]
+                    ]
+                },
+                {
+                    "kind": "Line",
+                    "points": [
+                        [
+                            -11,
+                            -16
+                        ],
+                        [
+                            -11,
+                            -12
+                        ]
+                    ]
+                }
+            ],
+            "referencePrefix": "C",
+            "showsReference": true,
+            "terminals": [
+                {
+                    "name": "+",
+                    "x": -20,
+                    "y": 0
+                },
+                {
+                    "name": "-",
+                    "x": 20,
+                    "y": 0
+                }
+            ]
+        },
+        {
+            "category": "Signals/Grounds",
+            "defaultPropertyJustification": "middle",
+            "id": "Ground",
+            "name": "Earth",
+            "primitives": [
+                {
+                    "kind": "Line",
+                    "points": [
+                        [
+                            0,
+                            -20
+                        ],
+                        [
+                            0,
+                            0
+                        ]
+                    ]
+                },
+                {
+                    "kind": "Line",
+                    "points": [
+                        [
+                            -10,
+                            0
+                        ],
+                        [
+                            10,
+                            0
+                        ]
+                    ]
+                },
+                {
+                    "kind": "Line",
+                    "points": [
+                        [
+                            -6,
+                            4
+                        ],
+                        [
+                            6,
+                            4
+                        ]
+                    ]
+                },
+                {
+                    "kind": "Line",
+                    "points": [
+                        [
+                            -2,
+                            8
+                        ],
+                        [
+                            2,
+                            8
+                        ]
+                    ]
+                }
+            ],
+            "referencePrefix": "GND",
+            "showsReference": false,
+            "terminals": [
+                {
+                    "name": "1",
+                    "x": 0,
+                    "y": -20
+                }
+            ]
+        },
+        {
+            "category": "Semiconductors/Transistors",
+            "id": "NPN.Compact30",
+            "name": "NPN",
+            "primitives": [
+                {
+                    "kind": "Line",
+                    "points": [
+                        [
+                            -20,
+                            0
+                        ],
+                        [
+                            -5,
+                            0
+                        ]
+                    ]
+                },
+                {
+                    "kind": "Line",
+                    "points": [
+                        [
+                            -5,
+                            -10
+                        ],
+                        [
+                            -5,
+                            10
+                        ]
+                    ]
+                },
+                {
+                    "kind": "Polyline",
+                    "points": [
+                        [
+                            -5,
+                            -5
+                        ],
+                        [
+                            10,
+                            -14
+                        ],
+                        [
+                            10,
+                            -20
+                        ]
+                    ]
+                },
+                {
+                    "kind": "Polyline",
+                    "points": [
+                        [
+                            -5,
+                            5
+                        ],
+                        [
+                            10,
+                            14
+                        ],
+                        [
+                            10,
+                            20
+                        ]
+                    ]
+                },
+                {
+                    "fillColor": "black",
+                    "filled": true,
+                    "kind": "Polygon",
+                    "points": [
+                        [
+                            8,
+                            12.8
+                        ],
+                        [
+                            1.569,
+                            11.857
+                        ],
+                        [
+                            4.141,
+                            7.569
+                        ]
+                    ]
+                }
+            ],
+            "referencePrefix": "Q",
+            "showsReference": true,
+            "terminals": [
+                {
+                    "name": "base",
+                    "x": -20,
+                    "y": 0
+                },
+                {
+                    "name": "collector",
+                    "x": 10,
+                    "y": -20
+                },
+                {
+                    "name": "emitter",
+                    "x": 10,
+                    "y": 20
+                }
+            ]
+        },
+        {
+            "category": "Semiconductors/Transistors",
+            "id": "PNP.Compact30",
+            "name": "PNP",
+            "primitives": [
+                {
+                    "kind": "Line",
+                    "points": [
+                        [
+                            -20,
+                            0
+                        ],
+                        [
+                            -5,
+                            0
+                        ]
+                    ]
+                },
+                {
+                    "kind": "Line",
+                    "points": [
+                        [
+                            -5,
+                            10
+                        ],
+                        [
+                            -5,
+                            -10
+                        ]
+                    ]
+                },
+                {
+                    "kind": "Polyline",
+                    "points": [
+                        [
+                            -5,
+                            5
+                        ],
+                        [
+                            10,
+                            14
+                        ],
+                        [
+                            10,
+                            20
+                        ]
+                    ]
+                },
+                {
+                    "kind": "Polyline",
+                    "points": [
+                        [
+                            -5,
+                            -5
+                        ],
+                        [
+                            10,
+                            -14
+                        ],
+                        [
+                            10,
+                            -20
+                        ]
+                    ]
+                },
+                {
+                    "fillColor": "black",
+                    "filled": true,
+                    "kind": "Polygon",
+                    "points": [
+                        [
+                            -3,
+                            -6.2
+                        ],
+                        [
+                            3.431,
+                            -7.143
+                        ],
+                        [
+                            0.859,
+                            -11.431
+                        ]
+                    ]
+                }
+            ],
+            "referencePrefix": "Q",
+            "showsReference": true,
+            "terminals": [
+                {
+                    "name": "base",
+                    "x": -20,
+                    "y": 0
+                },
+                {
+                    "name": "collector",
+                    "x": 10,
+                    "y": 20
+                },
+                {
+                    "name": "emitter",
+                    "x": 10,
+                    "y": -20
+                }
+            ]
+        },
+        {
+            "category": "Signals/Ports",
+            "defaultValue": "IN",
+            "id": "Port.Input",
+            "name": "Input",
+            "primitives": [
+                {
+                    "filled": true,
+                    "kind": "Polygon",
+                    "points": [
+                        [
+                            -10,
+                            -6
+                        ],
+                        [
+                            4,
+                            -6
+                        ],
+                        [
+                            10,
+                            0
+                        ],
+                        [
+                            4,
+                            6
+                        ],
+                        [
+                            -10,
+                            6
+                        ]
+                    ]
+                },
+                {
+                    "kind": "Line",
+                    "points": [
+                        [
+                            10,
+                            0
+                        ],
+                        [
+                            20,
+                            0
+                        ]
+                    ]
+                }
+            ],
+            "referencePrefix": "PORT",
+            "showsReference": false,
+            "terminals": [
+                {
+                    "name": "connection",
+                    "x": 20,
+                    "y": 0
+                }
+            ]
+        },
+        {
+            "category": "Signals/Ports",
+            "defaultValue": "OUT",
+            "id": "Port.Output",
+            "name": "Output",
+            "primitives": [
+                {
+                    "filled": true,
+                    "kind": "Polygon",
+                    "points": [
+                        [
+                            -10,
+                            -6
+                        ],
+                        [
+                            4,
+                            -6
+                        ],
+                        [
+                            10,
+                            0
+                        ],
+                        [
+                            4,
+                            6
+                        ],
+                        [
+                            -10,
+                            6
+                        ]
+                    ]
+                },
+                {
+                    "kind": "Line",
+                    "points": [
+                        [
+                            -20,
+                            0
+                        ],
+                        [
+                            -10,
+                            0
+                        ]
+                    ]
+                }
+            ],
+            "referencePrefix": "PORT",
+            "showsReference": false,
+            "terminals": [
+                {
+                    "name": "connection",
+                    "x": -20,
+                    "y": 0
+                }
+            ]
+        },
+        {
+            "category": "Passives",
+            "id": "Potentiometer",
+            "name": "Potentiometer",
+            "primitives": [
+                {
+                    "kind": "Line",
+                    "points": [
+                        [
+                            -20,
+                            0
+                        ],
+                        [
+                            -10,
+                            0
+                        ]
+                    ]
+                },
+                {
+                    "kind": "Line",
+                    "points": [
+                        [
+                            10,
+                            0
+                        ],
+                        [
+                            20,
+                            0
+                        ]
+                    ]
+                },
+                {
+                    "filled": true,
+                    "kind": "Polygon",
+                    "points": [
+                        [
+                            -10,
+                            -5
+                        ],
+                        [
+                            10,
+                            -5
+                        ],
+                        [
+                            10,
+                            5
+                        ],
+                        [
+                            -10,
+                            5
+                        ]
+                    ]
+                },
+                {
+                    "kind": "Line",
+                    "points": [
+                        [
+                            0,
+                            -20
+                        ],
+                        [
+                            0,
+                            -5
+                        ]
+                    ]
+                },
+                {
+                    "fillColor": "black",
+                    "filled": true,
+                    "kind": "Polygon",
+                    "points": [
+                        [
+                            -4,
+                            -13
+                        ],
+                        [
+                            0,
+                            -5
+                        ],
+                        [
+                            4,
+                            -13
+                        ]
+                    ]
+                },
+                {
+                    "kind": "Line",
+                    "points": [
+                        [
+                            -6,
+                            0
+                        ],
+                        [
+                            5,
+                            0
+                        ]
+                    ]
+                },
+                {
+                    "fillColor": "black",
+                    "filled": true,
+                    "kind": "Polygon",
+                    "points": [
+                        [
+                            2,
+                            -2
+                        ],
+                        [
+                            6,
+                            0
+                        ],
+                        [
+                            2,
+                            2
+                        ]
+                    ]
+                }
+            ],
+            "referencePrefix": "VR",
+            "showsReference": true,
+            "terminals": [
+                {
+                    "name": "1",
+                    "x": -20,
+                    "y": 0
+                },
+                {
+                    "name": "2",
+                    "x": 20,
+                    "y": 0
+                },
+                {
+                    "name": "wiper",
+                    "x": 0,
+                    "y": -20
+                }
+            ]
+        },
+        {
+            "category": "Signals/Power Rails",
+            "defaultPropertyJustification": "middle",
+            "defaultValue": "Vcc",
+            "id": "Rail.VCC",
+            "name": "Power Rail",
+            "primitives": [
+                {
+                    "kind": "Line",
+                    "points": [
+                        [
+                            0,
+                            20
+                        ],
+                        [
+                            0,
+                            0
+                        ]
+                    ]
+                },
+                {
+                    "kind": "Line",
+                    "points": [
+                        [
+                            -10,
+                            0
+                        ],
+                        [
+                            10,
+                            0
+                        ]
+                    ]
+                },
+                {
+                    "fillColor": "black",
+                    "filled": true,
+                    "kind": "Circle",
+                    "points": [
+                        [
+                            0,
+                            0
+                        ]
+                    ],
+                    "radius": 2
+                }
+            ],
+            "referencePrefix": "PWR",
+            "showsReference": false,
+            "terminals": [
+                {
+                    "name": "connection",
+                    "x": 0,
+                    "y": 20
+                }
+            ]
+        },
+        {
+            "category": "Passives",
+            "id": "Resistor",
+            "name": "Resistor",
+            "primitives": [
+                {
+                    "filled": true,
+                    "kind": "Polygon",
+                    "points": [
+                        [
+                            -10,
+                            -5
+                        ],
+                        [
+                            10,
+                            -5
+                        ],
+                        [
+                            10,
+                            5
+                        ],
+                        [
+                            -10,
+                            5
+                        ]
+                    ]
+                },
+                {
+                    "kind": "Line",
+                    "points": [
+                        [
+                            -20,
+                            0
+                        ],
+                        [
+                            -10,
+                            0
+                        ]
+                    ]
+                },
+                {
+                    "kind": "Line",
+                    "points": [
+                        [
+                            10,
+                            0
+                        ],
+                        [
+                            20,
+                            0
+                        ]
+                    ]
+                }
+            ],
+            "referencePrefix": "R",
+            "showsReference": true,
+            "terminals": [
+                {
+                    "name": "1",
+                    "x": -20,
+                    "y": 0
+                },
+                {
+                    "name": "2",
+                    "x": 20,
+                    "y": 0
+                }
+            ]
+        }
+    ],
+    "wires": [
+        {
+            "end": {
+                "node": 28
+            },
+            "id": 102,
+            "points": [
+                [
+                    -300,
+                    -230
+                ],
+                [
+                    -300,
+                    -100
+                ]
+            ],
+            "start": {
+                "component": 1,
+                "terminal": 1
+            }
+        },
+        {
+            "end": {
+                "component": 5,
+                "terminal": 0
+            },
+            "id": 103,
+            "points": [
+                [
+                    -300,
+                    -100
+                ],
+                [
+                    -270,
+                    -100
+                ]
+            ],
+            "start": {
+                "node": 28
+            }
+        },
+        {
+            "end": {
+                "node": 2
+            },
+            "id": 8,
+            "points": [
+                [
+                    -300,
+                    -270
+                ],
+                [
+                    -300,
+                    -300
+                ],
+                [
+                    -200,
+                    -300
+                ]
+            ],
+            "start": {
+                "component": 1,
+                "terminal": 0
+            }
+        },
+        {
+            "end": {
+                "component": 2,
+                "terminal": 0
+            },
+            "id": 9,
+            "points": [
+                [
+                    -200,
+                    -300
+                ],
+                [
+                    -200,
+                    -270
+                ]
+            ],
+            "start": {
+                "node": 2
+            }
+        },
+        {
+            "end": {
+                "node": 7
+            },
+            "id": 32,
+            "points": [
+                [
+                    -200,
+                    -20
+                ],
+                [
+                    -200,
+                    -100
+                ]
+            ],
+            "start": {
+                "component": 3,
+                "terminal": 0
+            }
+        },
+        {
+            "end": {
+                "node": 1
+            },
+            "id": 33,
+            "points": [
+                [
+                    -200,
+                    -100
+                ],
+                [
+                    -200,
+                    -150
+                ]
+            ],
+            "start": {
+                "node": 7
+            }
+        },
+        {
+            "end": {
+                "node": 1
+            },
+            "id": 7,
+            "points": [
+                [
+                    -200,
+                    -230
+                ],
+                [
+                    -200,
+                    -150
+                ]
+            ],
+            "start": {
+                "component": 2,
+                "terminal": 1
+            }
+        },
+        {
+            "end": {
+                "node": 8
+            },
+            "id": 36,
+            "points": [
+                [
+                    -150,
+                    -120
+                ],
+                [
+                    -150,
+                    -150
+                ]
+            ],
+            "start": {
+                "component": 4,
+                "terminal": 2
+            }
+        },
+        {
+            "end": {
+                "node": 4
+            },
+            "id": 37,
+            "points": [
+                [
+                    -150,
+                    -150
+                ],
+                [
+                    -150,
+                    -200
+                ]
+            ],
+            "start": {
+                "node": 8
+            }
+        },
+        {
+            "end": {
+                "component": 6,
+                "terminal": 1
+            },
+            "id": 18,
+            "points": [
+                [
+                    -150,
+                    -200
+                ],
+                [
+                    -150,
+                    -230
+                ]
+            ],
+            "start": {
+                "node": 4
+            }
+        },
+        {
+            "end": {
+                "node": 3
+            },
+            "id": 14,
+            "points": [
+                [
+                    -150,
+                    -270
+                ],
+                [
+                    -150,
+                    -300
+                ]
+            ],
+            "start": {
+                "component": 6,
+                "terminal": 0
+            }
+        },
+        {
+            "end": {
+                "node": 2
+            },
+            "id": 15,
+            "points": [
+                [
+                    -150,
+                    -300
+                ],
+                [
+                    -200,
+                    -300
+                ]
+            ],
+            "start": {
+                "node": 3
+            }
+        },
+        {
+            "end": {
+                "node": 5
+            },
+            "id": 22,
+            "points": [
+                [
+                    -100,
+                    -270
+                ],
+                [
+                    -100,
+                    -300
+                ]
+            ],
+            "start": {
+                "component": 8,
+                "terminal": 0
+            }
+        },
+        {
+            "end": {
+                "node": 3
+            },
+            "id": 23,
+            "points": [
+                [
+                    -100,
+                    -300
+                ],
+                [
+                    -150,
+                    -300
+                ]
+            ],
+            "start": {
+                "node": 5
+            }
+        },
+        {
+            "end": {
+                "node": 10
+            },
+            "id": 46,
+            "points": [
+                [
+                    -50,
+                    -270
+                ],
+                [
+                    -50,
+                    -300
+                ]
+            ],
+            "start": {
+                "component": 9,
+                "terminal": 0
+            }
+        },
+        {
+            "end": {
+                "node": 5
+            },
+            "id": 47,
+            "points": [
+                [
+                    -50,
+                    -300
+                ],
+                [
+                    -100,
+                    -300
+                ]
+            ],
+            "start": {
+                "node": 10
+            }
+        },
+        {
+            "end": {
+                "node": 11
+            },
+            "id": 49,
+            "points": [
+                [
+                    -100,
+                    -170
+                ],
+                [
+                    -100,
+                    -200
+                ]
+            ],
+            "start": {
+                "component": 7,
+                "terminal": 2
+            }
+        },
+        {
+            "end": {
+                "component": 8,
+                "terminal": 1
+            },
+            "id": 50,
+            "points": [
+                [
+                    -100,
+                    -200
+                ],
+                [
+                    -100,
+                    -230
+                ]
+            ],
+            "start": {
+                "node": 11
+            }
+        },
+        {
+            "end": {
+                "node": 6
+            },
+            "id": 29,
+            "points": [
+                [
+                    -150,
+                    -80
+                ],
+                [
+                    -150,
+                    -50
+                ],
+                [
+                    -100,
+                    -50
+                ]
+            ],
+            "start": {
+                "component": 4,
+                "terminal": 1
+            }
+        },
+        {
+            "end": {
+                "node": 9
+            },
+            "id": 39,
+            "points": [
+                [
+                    -100,
+                    -50
+                ],
+                [
+                    -100,
+                    -100
+                ]
+            ],
+            "start": {
+                "node": 6
+            }
+        },
+        {
+            "end": {
+                "component": 7,
+                "terminal": 1
+            },
+            "id": 40,
+            "points": [
+                [
+                    -100,
+                    -100
+                ],
+                [
+                    -100,
+                    -130
+                ]
+            ],
+            "start": {
+                "node": 9
+            }
+        },
+        {
+            "end": {
+                "node": 13
+            },
+            "id": 55,
+            "points": [
+                [
+                    -200,
+                    20
+                ],
+                [
+                    -200,
+                    50
+                ],
+                [
+                    -100,
+                    50
+                ]
+            ],
+            "start": {
+                "component": 3,
+                "terminal": 1
+            }
+        },
+        {
+            "end": {
+                "component": 10,
+                "terminal": 1
+            },
+            "id": 56,
+            "points": [
+                [
+                    -100,
+                    50
+                ],
+                [
+                    -100,
+                    20
+                ]
+            ],
+            "start": {
+                "node": 13
+            }
+        },
+        {
+            "end": {
+                "node": 6
+            },
+            "id": 31,
+            "points": [
+                [
+                    -100,
+                    -20
+                ],
+                [
+                    -100,
+                    -50
+                ]
+            ],
+            "start": {
+                "component": 10,
+                "terminal": 0
+            }
+        },
+        {
+            "end": {
+                "node": 7
+            },
+            "id": 34,
+            "points": [
+                [
+                    -180,
+                    -100
+                ],
+                [
+                    -200,
+                    -100
+                ]
+            ],
+            "start": {
+                "component": 4,
+                "terminal": 0
+            }
+        },
+        {
+            "end": {
+                "node": 7
+            },
+            "id": 35,
+            "points": [
+                [
+                    -230,
+                    -100
+                ],
+                [
+                    -200,
+                    -100
+                ]
+            ],
+            "start": {
+                "component": 5,
+                "terminal": 1
+            }
+        },
+        {
+            "end": {
+                "node": 8
+            },
+            "id": 38,
+            "points": [
+                [
+                    -130,
+                    -150
+                ],
+                [
+                    -150,
+                    -150
+                ]
+            ],
+            "start": {
+                "component": 7,
+                "terminal": 0
+            }
+        },
+        {
+            "end": {
+                "node": 9
+            },
+            "id": 41,
+            "points": [
+                [
+                    -70,
+                    -100
+                ],
+                [
+                    -100,
+                    -100
+                ]
+            ],
+            "start": {
+                "component": 12,
+                "terminal": 0
+            }
+        },
+        {
+            "end": {
+                "node": 15
+            },
+            "id": 61,
+            "points": [
+                [
+                    20,
+                    -100
+                ],
+                [
+                    50,
+                    -100
+                ],
+                [
+                    50,
+                    -150
+                ]
+            ],
+            "start": {
+                "component": 13,
+                "terminal": 0
+            }
+        },
+        {
+            "end": {
+                "node": 12
+            },
+            "id": 62,
+            "points": [
+                [
+                    50,
+                    -150
+                ],
+                [
+                    50,
+                    -200
+                ]
+            ],
+            "start": {
+                "node": 15
+            }
+        },
+        {
+            "end": {
+                "component": 11,
+                "terminal": 0
+            },
+            "id": 53,
+            "points": [
+                [
+                    50,
+                    -200
+                ],
+                [
+                    50,
+                    -230
+                ]
+            ],
+            "start": {
+                "node": 12
+            }
+        },
+        {
+            "end": {
+                "component": 13,
+                "terminal": 1
+            },
+            "id": 43,
+            "points": [
+                [
+                    -30,
+                    -100
+                ],
+                [
+                    -20,
+                    -100
+                ]
+            ],
+            "start": {
+                "component": 12,
+                "terminal": 1
+            }
+        },
+        {
+            "end": {
+                "component": 13,
+                "terminal": 0
+            },
+            "id": 45,
+            "points": [
+                [
+                    0,
+                    -120
+                ],
+                [
+                    20,
+                    -120
+                ],
+                [
+                    20,
+                    -100
+                ]
+            ],
+            "start": {
+                "component": 13,
+                "terminal": 2
+            }
+        },
+        {
+            "end": {
+                "node": 14
+            },
+            "id": 58,
+            "points": [
+                [
+                    50,
+                    -270
+                ],
+                [
+                    50,
+                    -300
+                ]
+            ],
+            "start": {
+                "component": 11,
+                "terminal": 1
+            }
+        },
+        {
+            "end": {
+                "node": 10
+            },
+            "id": 59,
+            "points": [
+                [
+                    50,
+                    -300
+                ],
+                [
+                    -50,
+                    -300
+                ]
+            ],
+            "start": {
+                "node": 14
+            }
+        },
+        {
+            "end": {
+                "node": 11
+            },
+            "id": 51,
+            "points": [
+                [
+                    -50,
+                    -230
+                ],
+                [
+                    -50,
+                    -200
+                ],
+                [
+                    -100,
+                    -200
+                ]
+            ],
+            "start": {
+                "component": 9,
+                "terminal": 1
+            }
+        },
+        {
+            "end": {
+                "node": 12
+            },
+            "id": 54,
+            "points": [
+                [
+                    120,
+                    -200
+                ],
+                [
+                    50,
+                    -200
+                ]
+            ],
+            "start": {
+                "component": 15,
+                "terminal": 0
+            }
+        },
+        {
+            "end": {
+                "node": 22
+            },
+            "id": 88,
+            "points": [
+                [
+                    150,
+                    20
+                ],
+                [
+                    150,
+                    50
+                ]
+            ],
+            "start": {
+                "component": 16,
+                "terminal": 1
+            }
+        },
+        {
+            "end": {
+                "node": 26
+            },
+            "id": 95,
+            "points": [
+                [
+                    150,
+                    50
+                ],
+                [
+                    140,
+                    50
+                ],
+                [
+                    100,
+                    50
+                ]
+            ],
+            "start": {
+                "node": 22
+            }
+        },
+        {
+            "end": {
+                "node": 13
+            },
+            "id": 96,
+            "points": [
+                [
+                    100,
+                    50
+                ],
+                [
+                    -100,
+                    50
+                ]
+            ],
+            "start": {
+                "node": 26
+            }
+        },
+        {
+            "end": {
+                "node": 17
+            },
+            "id": 69,
+            "points": [
+                [
+                    150,
+                    -220
+                ],
+                [
+                    150,
+                    -300
+                ]
+            ],
+            "start": {
+                "component": 15,
+                "terminal": 2
+            }
+        },
+        {
+            "end": {
+                "node": 25
+            },
+            "id": 92,
+            "points": [
+                [
+                    150,
+                    -300
+                ],
+                [
+                    100,
+                    -300
+                ]
+            ],
+            "start": {
+                "node": 17
+            }
+        },
+        {
+            "end": {
+                "node": 14
+            },
+            "id": 93,
+            "points": [
+                [
+                    100,
+                    -300
+                ],
+                [
+                    50,
+                    -300
+                ]
+            ],
+            "start": {
+                "node": 25
+            }
+        },
+        {
+            "end": {
+                "node": 15
+            },
+            "id": 63,
+            "points": [
+                [
+                    80,
+                    -150
+                ],
+                [
+                    50,
+                    -150
+                ]
+            ],
+            "start": {
+                "component": 17,
+                "terminal": 0
+            }
+        },
+        {
+            "end": {
+                "node": 16
+            },
+            "id": 66,
+            "points": [
+                [
+                    120,
+                    -150
+                ],
+                [
+                    150,
+                    -150
+                ]
+            ],
+            "start": {
+                "component": 17,
+                "terminal": 1
+            }
+        },
+        {
+            "end": {
+                "component": 15,
+                "terminal": 1
+            },
+            "id": 67,
+            "points": [
+                [
+                    150,
+                    -150
+                ],
+                [
+                    150,
+                    -180
+                ]
+            ],
+            "start": {
+                "node": 16
+            }
+        },
+        {
+            "end": {
+                "node": 20
+            },
+            "id": 81,
+            "points": [
+                [
+                    150,
+                    -20
+                ],
+                [
+                    150,
+                    -50
+                ]
+            ],
+            "start": {
+                "component": 16,
+                "terminal": 0
+            }
+        },
+        {
+            "end": {
+                "component": 18,
+                "terminal": 1
+            },
+            "id": 82,
+            "points": [
+                [
+                    150,
+                    -50
+                ],
+                [
+                    150,
+                    -80
+                ]
+            ],
+            "start": {
+                "node": 20
+            }
+        },
+        {
+            "end": {
+                "node": 16
+            },
+            "id": 68,
+            "points": [
+                [
+                    150,
+                    -120
+                ],
+                [
+                    150,
+                    -150
+                ]
+            ],
+            "start": {
+                "component": 18,
+                "terminal": 0
+            }
+        },
+        {
+            "end": {
+                "node": 18
+            },
+            "id": 72,
+            "points": [
+                [
+                    200,
+                    -270
+                ],
+                [
+                    200,
+                    -300
+                ]
+            ],
+            "start": {
+                "component": 19,
+                "terminal": 0
+            }
+        },
+        {
+            "end": {
+                "node": 17
+            },
+            "id": 73,
+            "points": [
+                [
+                    200,
+                    -300
+                ],
+                [
+                    150,
+                    -300
+                ]
+            ],
+            "start": {
+                "node": 18
+            }
+        },
+        {
+            "end": {
+                "node": 18
+            },
+            "id": 74,
+            "points": [
+                [
+                    300,
+                    -270
+                ],
+                [
+                    300,
+                    -300
+                ],
+                [
+                    200,
+                    -300
+                ]
+            ],
+            "start": {
+                "component": 22,
+                "terminal": 0
+            }
+        },
+        {
+            "end": {
+                "node": 16
+            },
+            "id": 75,
+            "points": [
+                [
+                    230,
+                    -150
+                ],
+                [
+                    150,
+                    -150
+                ]
+            ],
+            "start": {
+                "component": 21,
+                "terminal": 0
+            }
+        },
+        {
+            "end": {
+                "node": 19
+            },
+            "id": 77,
+            "points": [
+                [
+                    300,
+                    -120
+                ],
+                [
+                    300,
+                    -150
+                ]
+            ],
+            "start": {
+                "node": 23
+            }
+        },
+        {
+            "end": {
+                "component": 22,
+                "terminal": 1
+            },
+            "id": 78,
+            "points": [
+                [
+                    300,
+                    -150
+                ],
+                [
+                    300,
+                    -230
+                ]
+            ],
+            "start": {
+                "node": 19
+            }
+        },
+        {
+            "end": {
+                "node": 19
+            },
+            "id": 79,
+            "points": [
+                [
+                    270,
+                    -150
+                ],
+                [
+                    300,
+                    -150
+                ]
+            ],
+            "start": {
+                "component": 21,
+                "terminal": 1
+            }
+        },
+        {
+            "end": {
+                "node": 24
+            },
+            "id": 80,
+            "points": [
+                [
+                    270,
+                    -50
+                ],
+                [
+                    300,
+                    -50
+                ],
+                [
+                    300,
+                    -80
+                ]
+            ],
+            "start": {
+                "component": 20,
+                "terminal": 1
+            }
+        },
+        {
+            "end": {
+                "node": 21
+            },
+            "id": 84,
+            "points": [
+                [
+                    230,
+                    -50
+                ],
+                [
+                    200,
+                    -50
+                ]
+            ],
+            "start": {
+                "component": 20,
+                "terminal": 0
+            }
+        },
+        {
+            "end": {
+                "node": 20
+            },
+            "id": 85,
+            "points": [
+                [
+                    200,
+                    -50
+                ],
+                [
+                    150,
+                    -50
+                ]
+            ],
+            "start": {
+                "node": 21
+            }
+        },
+        {
+            "end": {
+                "node": 21
+            },
+            "id": 86,
+            "points": [
+                [
+                    200,
+                    -230
+                ],
+                [
+                    200,
+                    -50
+                ]
+            ],
+            "start": {
+                "component": 19,
+                "terminal": 1
+            }
+        },
+        {
+            "end": {
+                "node": 27
+            },
+            "id": 99,
+            "points": [
+                [
+                    400,
+                    -20
+                ],
+                [
+                    400,
+                    -50
+                ]
+            ],
+            "start": {
+                "component": 25,
+                "terminal": 0
+            }
+        },
+        {
+            "end": {
+                "component": 24,
+                "terminal": 2
+            },
+            "id": 100,
+            "points": [
+                [
+                    400,
+                    -50
+                ],
+                [
+                    400,
+                    -80
+                ]
+            ],
+            "start": {
+                "node": 27
+            }
+        },
+        {
+            "end": {
+                "node": 22
+            },
+            "id": 90,
+            "points": [
+                [
+                    400,
+                    20
+                ],
+                [
+                    400,
+                    50
+                ],
+                [
+                    150,
+                    50
+                ]
+            ],
+            "start": {
+                "component": 25,
+                "terminal": 1
+            }
+        },
+        {
+            "end": {
+                "component": 24,
+                "terminal": 0
+            },
+            "id": 91,
+            "points": [
+                [
+                    320,
+                    -100
+                ],
+                [
+                    370,
+                    -100
+                ]
+            ],
+            "start": {
+                "component": 27,
+                "terminal": 2
+            }
+        },
+        {
+            "end": {
+                "node": 25
+            },
+            "id": 94,
+            "points": [
+                [
+                    100,
+                    -270
+                ],
+                [
+                    100,
+                    -300
+                ]
+            ],
+            "start": {
+                "component": 28,
+                "terminal": 0
+            }
+        },
+        {
+            "end": {
+                "node": 26
+            },
+            "id": 97,
+            "points": [
+                [
+                    100,
+                    80
+                ],
+                [
+                    100,
+                    50
+                ]
+            ],
+            "start": {
+                "component": 30,
+                "terminal": 0
+            }
+        },
+        {
+            "end": {
+                "component": 29,
+                "terminal": 0
+            },
+            "id": 98,
+            "points": [
+                [
+                    400,
+                    -120
+                ],
+                [
+                    400,
+                    -280
+                ]
+            ],
+            "start": {
+                "component": 24,
+                "terminal": 1
+            }
+        },
+        {
+            "end": {
+                "node": 27
+            },
+            "id": 101,
+            "points": [
+                [
+                    470,
+                    -50
+                ],
+                [
+                    400,
+                    -50
+                ]
+            ],
+            "start": {
+                "component": 32,
+                "terminal": 0
+            }
+        },
+        {
+            "end": {
+                "node": 28
+            },
+            "id": 104,
+            "points": [
+                [
+                    -370,
+                    -100
+                ],
+                [
+                    -300,
+                    -100
+                ]
+            ],
+            "start": {
+                "component": 31,
+                "terminal": 0
+            }
+        }
+    ]
+}

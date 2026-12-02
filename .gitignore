@@ -19,13 +19,12 @@ $RECYCLE.BIN/
 *.dwl
 *.dwl2
 _autosave*
+*_backup/
+*.eprj_backup
 
 # Secrets and local settings
 .env
 .claude/settings.local.json
 
 # Third-party reference documents (kept locally, not redistributed)
-1073-fullpak.pdf
-Neve_1073_1084_User_Manual_Issue5.pdf
-VTX-101-xx-Audio-Input-D0011.pdf
 docs/reference/*.pdf
